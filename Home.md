@@ -10,5 +10,5 @@ Ref: [Wikipedia_Sudoku ](https://en.wikipedia.org/wiki/Sudoku)
 The Sudoku Generator is a program that allows the user to quickly create multiple Sudoku Puzzles and their Solutions. It is a tool mainly aimed at companies who need to generate Sudoku Puzzle puzzle books. 
 
 ## Table of Contents ##
-
+[User Manual](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR.wiki.git)
  
