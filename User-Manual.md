@@ -1,4 +1,4 @@
-## Welcome ##
+# User Manual #
 This User Manual explains how to run the Sudoku Generator program.
 
 Before starting, it is recommended that your PC/Laptop has a C compiler installed and the necessary software to run the code. If you do not, then a compiler can be downloaded by following the instruction on this [link](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/blob/development/lib/04_CompileCwithGCC.pdf). 
