@@ -1,4 +1,4 @@
-# Welcome #
+# Developer Manual #
 The developer manual explains some of the coding decisions by the programmers and gives some details on how to run testing of the program.
 
 ## Software Design ##
