@@ -17,20 +17,49 @@ If you do not have git installed, then you can simply download the [zip file](ht
 2. On the terminal, type in: make sudoku
 
 ## Run the program ##
-1. On the terminal (Cygwin if using Windows) and set your directory at "/Group_H_SUDOKU-GENERATOR".   
-2. On the terminal, type in: bin/SUDOKU.exe
-3. An input message will appear requesting the Sudoku Puzzle's difficulty level. Input the number relevant to the difficulty level shown on the terminal and press ENTER. Their are 4 difficulty levels:
-	- 0 - Easy: 	   40 numbers are shown on the puzzle
-	- 1 - Medium:	   34 numbers are shown on the puzzle
-	- 2 - Hard:	   28 numbers are shown on the puzzle 
-	- 3 - Very Hard:   24 numbers are shown on the puzzle
+1. On the terminal (Cygwin if using Windows) and set your directory at "/Group_H_SUDOKU-GENERATOR/bin".   
+2. On the terminal, type in: ./SUDOKU.exe
+3. An input message will appear requesting the Sudoku Puzzle's difficulty level. Input the **number** relevant to the difficulty level shown on the terminal and press ENTER. Their are 4 difficulty levels:
+	- **0** - Easy:        40 numbers are shown on the puzzle
+	- **1** - Medium:      34 numbers are shown on the puzzle
+	- **2** - Hard:	       28 numbers are shown on the puzzle 
+	- **3** - Very Hard:   24 numbers are shown on the puzzle
 
-4. The next input message will appear requesting the number of Sudoku Puzzle's to be generated.You can request a maximum of 40 Sudokus per software run. Input the requested number of Sudoku puzzle on the terminal and press ENTER. 
+4. The next input message will appear requesting the number of Sudoku Puzzle's to be generated. You can request a maximum of 40 Sudoku's per software run. Input the requested number of Sudoku puzzle on the terminal and press ENTER. 
 
-5. The output of the program will generate pairs of .CSV files in the "/Group_H_SUDOKU-GENERATOR/output" directory  equal to the number of requested puzzles in the :
-	- Sudoku puzzle;
-	- Sudoku solution; 
+5. A message will appear on the terminal showing your inputs. This indicates that the program has created the Sudoku's and the program can end by pressing ENTER.  
 
-For example, if the input request is ten hard Sudoku puzzles, the the program will generate 
-ten Sudoku puzzles and their ten respective Sudoku solutions. 
+6. The output of the program will generate pairs of .CSV files in the "/Group_H_SUDOKU-GENERATOR/output" directory equal to the number of requested puzzles in the program. The naming format of the Sudoku files are as such:
+    * sudoku_puzzle_"difficulty level"_"iteration".csv
+    * sudoku_answer_"difficulty level"_"iteration".csv
+
+### Example ###
+Let say you want to generate three (3) hard Sudoku puzzles:
+1. Set your terminal directory to: .../Group_H_SUDOKU-GENERATOR/bin;
+2. Type on the terminal: ./SUDOKU.exe
+3. When requesting difficulty level, type in: **2**; 
+4. Press the "ENTER" key;
+5. When requesting Number of Sudokus, type in: **3**;
+6. Press the "ENTER" key;
+7. The terminal will show:
+>     Difficulty level: 2
+>     Number of sudokus: 3
+>     Sudoku generator has finished creating 3 sudoku(s).
+>     Press enter to exit
+8. Press the "ENTER" key;
+9. The Sudoku .CSV files are located in the ".../Group_H_SUDOKU-GENERATOR/output" directory and will create files with names as such:
+>     sudoku_answer_hard_1.csv
+>     sudoku_answer_hard_2.csv
+>     sudoku_answer_hard_3.csv
+>     sudoku_puzzle_hard_1.csv
+>     sudoku_puzzle_hard_2.csv
+>     sudoku_puzzle_hard_3.csv
+      
+### Notes ###
+
+1. If you run the program a again and generating Sudoku's with the same difficulty level as previously generated, then the program will write the new data over the Sudoku files that are currently in the /output directory.   
+
+
+
+
  
