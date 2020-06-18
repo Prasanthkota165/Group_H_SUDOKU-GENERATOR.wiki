@@ -1,7 +1,7 @@
-### Welcome ###
+# Welcome #
 The developer manual explains some of the coding decisions by the programmers and gives some details on how to run testing of the program.
 
-### Software Design ###
+## Software Design ##
 
 The design of the Sudoku Generator is based on an basic Sudoku Generator Algorithm proposed in the Software Design document. The algorithm goes like this:
 1. Choose an already existing matrix, such as the one on Figure 1.
