@@ -37,17 +37,18 @@ If you do not have git installed, then you can simply download the [zip file](ht
 Let say you want to generate three (3) hard Sudoku puzzles:
 1. Set your terminal directory to: .../Group_H_SUDOKU-GENERATOR/bin;
 2. Type on the terminal: ./SUDOKU.exe
-3. When requesting difficulty level, type in: **2**; 
-4. Press the "ENTER" key;
-5. When requesting Number of Sudokus, type in: **3**;
-6. Press the "ENTER" key;
-7. The terminal will show:
+3. Press the "ENTER" key;
+4. When requesting difficulty level, type in: **2**; 
+5. Press the "ENTER" key;
+6. When requesting Number of Sudokus, type in: **3**;
+7. Press the "ENTER" key;
+8. The terminal will show:
 >     Difficulty level: 2
 >     Number of sudokus: 3
 >     Sudoku generator has finished creating 3 sudoku(s).
 >     Press enter to exit
-8. Press the "ENTER" key;
-9. The Sudoku .CSV files are located in the ".../Group_H_SUDOKU-GENERATOR/output" directory and will create files with names as such:
+9. Press the "ENTER" key;
+10. The Sudoku .CSV files are located in the ".../Group_H_SUDOKU-GENERATOR/output" directory and will create files with names as such:
 >     sudoku_answer_hard_1.csv
 >     sudoku_answer_hard_2.csv
 >     sudoku_answer_hard_3.csv
@@ -56,7 +57,6 @@ Let say you want to generate three (3) hard Sudoku puzzles:
 >     sudoku_puzzle_hard_3.csv
       
 ### Notes ###
-
 1. If you run the program a again and generating Sudoku's with the same difficulty level as previously generated, then the program will write the new data over the Sudoku files that are currently in the /output directory.   
 
 
