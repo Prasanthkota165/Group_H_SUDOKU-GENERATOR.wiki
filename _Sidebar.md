@@ -8,5 +8,5 @@
 * [Functions](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#sudoku-generator-functions)
    * [User Input](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#users-input)
    * [Generate Sudoku Template](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#generate-sudoku-template)
-   *  
+   * [Rearrange Sudoku Rows and Columns](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#rearrange-sudoku-rows-and-columns) 
 
