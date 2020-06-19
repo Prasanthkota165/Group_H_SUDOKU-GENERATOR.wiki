@@ -1,0 +1,108 @@
+# Sudoku Generator Functions #
+
+In this program, multiple functions were created to support the program. They are categorized in this document by the phase of the program.
+
+## User's Input ##
+
+## Generate Sudoku Template ##
+
+## Rearrange Sudoku Rows and Columns ##
+
+## Test Sudoku Rules ##
+
+## Apply Masking Pattern ##
+
+## Apply Sudoku Solver ## 
+In order to solve the Sudoku puzzle, backtracking was chosen as it provides a sure-fire way to solve it logicaly. Each Sudoku can be solved by assigning numbers to empty cells one by one. Before assigning a number, the program checks whether it is safe to assign in the cell. It also checks that the same number is not present in the cell's row, column and 3X3 subgrid as the cell. After checking for conflicts, the program assigns the number, and recursively checks whether this assignment leads to a solution or not. If the assignment doesn’t lead to a solution, then the program tries the next number for the current empty cell. And if none of the number (1 to 9) leads to a solution, the program returns false and prints no solution exists.
+
+Algorithm:
+
+1. Function checks after assigning the current if the grid has conflicts or not. Keeps the location of the cell by assigning it to an array. If any number has a frequency greater than 1 in the row, col or grid, return false. Else return true.
+2. Create a recursive function which takes the Sudoku Puzzle with the new assigned cell.
+3. Checks for any empty location. If present then assign a number from 1 to 9, check if assigning the number to current index creates a conflict or not. If no conflict, then recursively call the function for all safe cases from 1 to 9. 
+4. If there is no unassigned location left i the Sudoku, then return true.
+
+
+### _Bool solver_sudoku(int [ROWS][COLS], int [ROWS][COLS]) ###
+This function takes in a Sudoku puzzle and verifies if the Sudoku puzzle is solvable. It begins by copying the Sudoku Puzzle into a temporary 2D int array which can be called a temporary Sudoku. The temporary sudoku is then used as a parameter to the function apply_solver(). The return of the function apply_solver() will either return TRUE if it is solvable. If the temporary sudoku puzzle is not solvable, then the function will return FALSE and print a message saying "No solution exists for this puzzle."
+ 
+The reason for copying the Sudoku Puzzle is that the function apply_solver() modifies the parameter as the sudoku gets solved. It is important that the sudoku_puzzle does not get modified as it will be used further on in the program to write its data in a file, including the empty spaces. As such, a copy is needed to solve the Sudoku Puzzle. 
+
+@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to be verified.
+@param[out] temp_sudoku[9][9] The Sudoku Solution when solved.
+
+@return TRUE if it is solvable, FASLE if it is not.
+
+### _Bool apply_solver(int [ROWS][COLS]) ###
+This function takes a partially filled Sudoku Puzzle and attempts to assign values to all EMPTY locations in such a way to meet the requirements for a Sudoku Solution (no conflict across rows, columns, and boxes).
+
+First, it searches for an EMPTY slot in the Sudoku Puzzle by using the function find_next_empty(). If it can't find one, then the Sudoku Puzzle has been resolved, and the function will return TRUE. If it finds an EMPTY slot, then the function find_next_empty() will return FASLE and also return the row and column of that empty EMPTY slot.
+ 
+Afterwards, it will verify each whole number between 1 and 9 inclusively and detremine if there is a conflict with either the row, column or boxe related to that empty slot:
+     - If there is no conflict, then the function will call itself to continue searching for the next EMPTY slot. This
+       recursivity will end once all slots are no longer EMPTY and no slots conflicting with one another. 
+     - If there is a conflict with one of the numbers, then it will move on to the next one until all numbers have been 
+       used. Once all numbers are confirmed to be in conflict, then the function will return FALSE and return back to the 
+       previous call of apply_solver(). 
+
+@param[in/out] sudoku_puzzle[9][9] partial sudoku puzzle to be solved.
+
+@return TRUE if the sudoku puzzle has been solved, FALSE if it can't be solved.
+    
+### _Bool find_next_empty(int [ROWS][COLS], int [2]) ###
+This function searches the sudoku_puzzle parameter in order to find a slot that is EMPTY. If found, the reference parameters row, col will be set with the location of the EMPTY slot and true is returned. If no EMPTY slots remain in the Sudoku Puzzle, then FALSE will be returned. 
+
+@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check for EMPTY slots.
+@param[out] slot[2] An array to store the location of the EMPTY slot.
+
+@return TRUE if an EMPTY slot is found, FALSE if not.
+
+### _Bool no_conflict(int [ROWS][COLS], int, int, int) ###
+This function checks if the number is already placed in either the row, the column, or the 3x3 box of the location.
+ 
+The function uses three seperate functions where each function verifies a specific area of the Sudoku Puzzle (row, column or box). Each will return a _Bool value which indicates if the area is free of the requested number. 
+
+If at least one of the areas have an instance of the number already in place, then the function no_conflict() will return FALSE. If none of the areas have the requested number, then the function will return TRUE.
+ 
+@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check for a conflict.
+@param[in] row The row of the location to check for conflict.
+@param[in] col The column of the location to check for conflict.
+@param[in] num The number that needs to be verified for conflict.
+ 
+@return Returns TRUE if the location is free to place the number, FALSE if it will create a conflict.
+
+### _Bool used_in_row( int [ROWS][COLS], int, int) ###
+This functions checks if the requested number is already in the row by simply verifying each individual column of the row.
+
+@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check in.
+@param[in] row The row to verify if the number is already there.
+@param[in] num The number that needs to be verified.
+
+@return Returns TRUE if the row has the number already there, FALSE if not.
+
+### _Bool used_in_col(int[ROWS][COLS], int, int) ###
+This functions checks if the requested number is already in the column by simply verifying each individual row of the column.
+
+@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check in.
+@param[in] col The column to verify if the number is already there.
+@param[in] num The number that needs to be verified.
+
+@return Returns TRUE if the column has the number already there, FALSE if not.
+
+### _Bool used_in_box(int[ROWS][COLS], int, int , int) ###
+This functions checks if the requested number is already in the 3x3 by simply verifying each individual slot in the box.
+
+To determine which box the function needs to verify, the current row and column are needed to determine the starting point in the box. By dividing and multiplying the row and column by 3, the function can determine the starting point of the box verification.
+
+@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check in.
+@param[in] row The row of the current location.
+@param[in] col The column of the current location.
+@param[in] num The number that needs to be verified.
+
+@return Returns TRUE if the box has the number already there, FALSE if not.
+
+
+## Write Sudoku Puzzle/Solution ##
+
+
+  
