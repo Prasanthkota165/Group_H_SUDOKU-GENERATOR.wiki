@@ -15,7 +15,7 @@
    * [Write Sudoku Puzzle/Solution](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#write-sudoku-puzzlesolution)
 * [Testing](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Testing#testing)
    * [Run Testing](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Testing#run-testing)
-   * [User Input Testing](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Testing#users-input-testing)
+   * [User Input Testing](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Testing#user-input-testing)
    * [Generate Sudoku Template Testing](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Testing#generate-sudoku-template-testing)
    * [Rearrange Sudoku Rows and Columns Testing](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Testing#rearrange-sudoku-rows-and-columns-testing)
    * [Test Sudoku Rules Testing](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Testing#test-sudoku-rules-testing) 
