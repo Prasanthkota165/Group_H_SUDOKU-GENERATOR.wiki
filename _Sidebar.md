@@ -12,3 +12,4 @@
    * [Test Sudoku Rules](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#test-sudoku-rules) 
    * [Apply Masking Pattern](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#apply-masking-pattern)
    * [Apply Sudoku Solver](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#apply-sudoku-solver)
+   * [Write Sudoku Puzzle/Solution](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#write-sudoku-puzzlesolution)   
