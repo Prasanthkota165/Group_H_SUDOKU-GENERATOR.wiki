@@ -28,8 +28,8 @@ This function takes in a Sudoku puzzle and verifies if the Sudoku puzzle is solv
  
 The reason for copying the Sudoku Puzzle is that the function apply_solver() modifies the parameter as the sudoku gets solved. It is important that the sudoku_puzzle does not get modified as it will be used further on in the program to write its data in a file, including the empty spaces. As such, a copy is needed to solve the Sudoku Puzzle. 
 
-@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to be verified.
-@param[out] temp_sudoku[9][9] The Sudoku Solution when solved.
+@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to be verified.  
+@param[out] temp_sudoku[9][9] The Sudoku Solution when solved.  
 
 @return TRUE if it is solvable, FASLE if it is not.
 
@@ -52,8 +52,8 @@ Afterwards, it will verify each whole number between 1 and 9 inclusively and det
 ### _Bool find_next_empty(int [ROWS][COLS], int [2]) ###
 This function searches the sudoku_puzzle parameter in order to find a slot that is EMPTY. If found, the reference parameters row, col will be set with the location of the EMPTY slot and true is returned. If no EMPTY slots remain in the Sudoku Puzzle, then FALSE will be returned. 
 
-@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check for EMPTY slots.
-@param[out] slot[2] An array to store the location of the EMPTY slot.
+@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check for EMPTY slots.  
+@param[out] slot[2] An array to store the location of the EMPTY slot.  
 
 @return TRUE if an EMPTY slot is found, FALSE if not.
 
@@ -64,28 +64,28 @@ The function uses three seperate functions where each function verifies a specif
 
 If at least one of the areas have an instance of the number already in place, then the function no_conflict() will return FALSE. If none of the areas have the requested number, then the function will return TRUE.
  
-@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check for a conflict.
-@param[in] row The row of the location to check for conflict.
-@param[in] col The column of the location to check for conflict.
-@param[in] num The number that needs to be verified for conflict.
+@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check for a conflict.  
+@param[in] row The row of the location to check for conflict.  
+@param[in] col The column of the location to check for conflict.  
+@param[in] num The number that needs to be verified for conflict.  
  
 @return Returns TRUE if the location is free to place the number, FALSE if it will create a conflict.
 
 ### _Bool used_in_row( int [ROWS][COLS], int, int) ###
 This functions checks if the requested number is already in the row by simply verifying each individual column of the row.
 
-@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check in.
-@param[in] row The row to verify if the number is already there.
-@param[in] num The number that needs to be verified.
+@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check in.  
+@param[in] row The row to verify if the number is already there.  
+@param[in] num The number that needs to be verified.  
 
 @return Returns TRUE if the row has the number already there, FALSE if not.
 
 ### _Bool used_in_col(int[ROWS][COLS], int, int) ###
 This functions checks if the requested number is already in the column by simply verifying each individual row of the column.
 
-@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check in.
-@param[in] col The column to verify if the number is already there.
-@param[in] num The number that needs to be verified.
+@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check in.  
+@param[in] col The column to verify if the number is already there.  
+@param[in] num The number that needs to be verified.  
 
 @return Returns TRUE if the column has the number already there, FALSE if not.
 
@@ -94,10 +94,10 @@ This functions checks if the requested number is already in the 3x3 by simply ve
 
 To determine which box the function needs to verify, the current row and column are needed to determine the starting point in the box. By dividing and multiplying the row and column by 3, the function can determine the starting point of the box verification.
 
-@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check in.
-@param[in] row The row of the current location.
-@param[in] col The column of the current location.
-@param[in] num The number that needs to be verified.
+@param[in] sudoku_puzzle[9][9] The Sudoku Puzzle to check in.  
+@param[in] row The row of the current location.  
+@param[in] col The column of the current location.  
+@param[in] num The number that needs to be verified.  
 
 @return Returns TRUE if the box has the number already there, FALSE if not.
 
