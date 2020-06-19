@@ -23,7 +23,7 @@ Algorithm:
 4. If there is no unassigned location left i the Sudoku, then return true.
 
 
-### _Bool solver_sudoku(int [ROWS][COLS], int [ROWS][COLS]) ###
+### '_Bool solver_sudoku(int [ROWS][COLS], int [ROWS][COLS])' ###
 This function takes in a Sudoku puzzle and verifies if the Sudoku puzzle is solvable. It begins by copying the Sudoku Puzzle into a temporary 2D int array which can be called a temporary Sudoku. The temporary sudoku is then used as a parameter to the function apply_solver(). The return of the function apply_solver() will either return TRUE if it is solvable. If the temporary sudoku puzzle is not solvable, then the function will return FALSE and print a message saying "No solution exists for this puzzle."
  
 The reason for copying the Sudoku Puzzle is that the function apply_solver() modifies the parameter as the sudoku gets solved. It is important that the sudoku_puzzle does not get modified as it will be used further on in the program to write its data in a file, including the empty spaces. As such, a copy is needed to solve the Sudoku Puzzle. 
