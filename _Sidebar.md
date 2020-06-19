@@ -5,4 +5,5 @@
 * [Developer Manual](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Developer-Manual)
    * [Algorithm](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Developer-Manual#algorithm)
    * [Software Design](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Developer-Manual#software-design)
+* [Functions](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#sudoku-generator-functions)
 
