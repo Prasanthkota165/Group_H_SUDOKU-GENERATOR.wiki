@@ -6,5 +6,5 @@
    * [Algorithm](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Developer-Manual#algorithm)
    * [Software Design](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Developer-Manual#software-design)
 * [Functions](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#sudoku-generator-functions)
-   *[User Input](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#users-input) 
+   * [User Input](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#users-input) 
 
