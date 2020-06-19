@@ -68,6 +68,8 @@ Based on the requirements, the program can follow a simple process in five stage
 
 6. When the program finishes creating all of the requested Sudoku's, the program exits the loop and ends the program. 
        
-![Sudoku Generator Program](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/blob/development/lib/Sudoku%20flowchart%20(2).jpg)
+![Sudoku Generator Program Flowchart](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/blob/development/lib/Sudoku%20flowchart%20(2).jpg)
+
+
 
  
