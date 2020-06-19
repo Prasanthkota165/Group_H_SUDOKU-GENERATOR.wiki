@@ -17,7 +17,7 @@ If you do not have git installed, then you can simply download the [zip file](ht
 2. On the terminal, type in: make sudoku
 
 ## Run the program ##
-1. On the terminal (Cygwin if using Windows) and set your directory at "/Group_H_SUDOKU-GENERATOR/bin".   
+1. On the terminal (Cygwin if using Windows), set your directory at "/Group_H_SUDOKU-GENERATOR/bin".   
 2. On the terminal, type in: ./SUDOKU.exe
 3. An input message will appear requesting the Sudoku Puzzle's difficulty level. Input the **number** relevant to the difficulty level shown on the terminal and press ENTER. Their are 4 difficulty levels:
 	- **0** - Easy:        40 numbers are shown on the puzzle
