@@ -39,9 +39,9 @@ This function takes a partially filled Sudoku Puzzle and attempts to assign valu
 First, it searches for an EMPTY slot in the Sudoku Puzzle by using the function find_next_empty(). If it can't find one, then the Sudoku Puzzle has been resolved, and the function will return TRUE. If it finds an EMPTY slot, then the function find_next_empty() will return FASLE and also return the row and column of that empty EMPTY slot.
  
 Afterwards, it will verify each whole number between 1 and 9 inclusively and detremine if there is a conflict with either the row, column or boxe related to that empty slot:
-     - If there is no conflict, then the function will call itself to continue searching for the next EMPTY slot. This
+   * If there is no conflict, then the function will call itself to continue searching for the next EMPTY slot. This
        recursivity will end once all slots are no longer EMPTY and no slots conflicting with one another. 
-     - If there is a conflict with one of the numbers, then it will move on to the next one until all numbers have been 
+   * If there is a conflict with one of the numbers, then it will move on to the next one until all numbers have been 
        used. Once all numbers are confirmed to be in conflict, then the function will return FALSE and return back to the 
        previous call of apply_solver(). 
 
@@ -103,6 +103,31 @@ To determine which box the function needs to verify, the current row and column 
 
 
 ## Write Sudoku Puzzle/Solution ##
+Creating the Sudoku Puzzle and Solution files is a simple matter of writing the elements of the Sudoku arrays inside a valid file. Because the process of creating the Sudoku Puzzle file and Sudoku Solution file is the same for both, two functions are then needed: One function to create a single file, and one function to call the previously mentioned function twice.  
 
+### void output_sudoku(int [ROWS][COLS], int [ROWS][COLS], int) ###
+This function takes-in two sudoku grid (Sudoku Puzzle and Sudoku Solution) and calls on the function create_sudoku_file() to create a.CSV file for each Sudoku. It also creates the destination directory /output, in the event that the directory doesn't exist. 
 
+The function also contains a static variable that allows it to count the number of times outpu_sudoku has been used. This value is used in the naming of the files in the function create_sudoku_file(). 
+ 
+ @param[in] sudoku_solution The Sudoku Solution that will be created.  
+ @param[in] sudoku_puzzle The Sudoku Puzzle that will be created.  
+ @param[in] diff_lvl The difficulty level of the Sudoku Puzzle.  
+
+### void create_sudoku_file(int [ROWS][COLS], char*, int, int) ###
+This function takes-in an 9x9 array which representes a Sudoku grid (This can be either a Sudoku Puzzle or a Sudoku Solution). It will create a single CSV file in the ../output directory. The function will use three parameters to name the file:  
+   * The Sudoku type (Puzzle or Solution);  
+   * The difficulty level (easy, normal, hard, very hard);  
+   * The current iteration of the Sudoku.  
+ 
+Once the file name is made, the file itself is created and each element of the array is written on the file as a character. If the element is:
+   * an int between 1 and 9, then the corresponding character between 1 and 9 will be written; and  
+   * int 0, then ' ' will be written.  
+
+Once it has gone through the entire array, the function will then close file stream and end the function.   
+
+@param[in] sudoku The Sudoku with the data inside.  
+@param[in] sudoku_type The Sudoku type chosen by the user.  
+@param[in] diff_lvl The difficulty level of the Sudoku.  
+@param[in] output_count The current number of times a Sudoku pair has been created.   
   
