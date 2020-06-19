@@ -10,4 +10,5 @@
    * [Generate Sudoku Template](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#generate-sudoku-template)
    * [Rearrange Sudoku Rows and Columns](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#rearrange-sudoku-rows-and-columns)
    * [Test Sudoku Rules](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#test-sudoku-rules) 
-
+   * [Apply Masking Pattern](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#apply-masking-pattern)
+   * 
