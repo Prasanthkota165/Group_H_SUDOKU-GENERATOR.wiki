@@ -57,7 +57,7 @@ Let say you want to generate three (3) hard Sudoku puzzles:
 >     sudoku_puzzle_hard_3.csv
       
 ### Notes ###
-1. If you run the program a again and generating Sudoku's with the same difficulty level as previously generated, then the program will write the new data over the Sudoku files that are currently in the /output directory.   
+1. If you run the program again and generating Sudoku's with the same difficulty level as previously generated, then the program will write the new data over the Sudoku files that are currently in the /output directory.   
 
 
 
