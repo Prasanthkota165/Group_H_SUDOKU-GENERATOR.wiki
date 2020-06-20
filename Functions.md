@@ -11,6 +11,20 @@ In this program, multiple functions were created to support the program. They ar
 ## Test Sudoku Rules ##
 
 ## Apply Masking Pattern ##
+In order to create Sudoku puzzle numbers are masked (initialized to zero) from Sudoku puzzle based on the difficulty level. The difficulty levels are categorized as easy, medium, hard, and very hard, where 40, 34, 28, 24 numbers are only shown on the Sudoku game, conversely 41, 47, 53 and 57 numbers masked respectively.
+
+Algorithm:
+Function apply_mask creates unique masks in turn creates a unique Sudoku game. 
+The algorithm employs the following points 
+1) Sudoku game have a total of 81 cells,
+2) apply_mask function generates random numbers between 1 to 81, 
+3) The randomly generated numbers are used to represent cell locations of the puzzle,
+4) The randomly generated cell location information is then used to map to the rearranged_sudoku [9][9] array locations to mask numbers. 
+### void apply_mask(int reassenged_sudoku[ROWS][COLS], int diff_level, int apply_mask[ROWS][COLS]) ###
+
+@param rearranged_sudoku [in], Array containing the rearranged Sudoku game.
+@param diff_level [in], Difficulty level, it dictates how many numbers should be shown on Sudoku game
+@param masked_sudoku [out], Array containing the puzzle after the mask.
 
 ## Apply Sudoku Solver ## 
 In order to solve the Sudoku puzzle, backtracking was chosen as it provides a sure-fire way to solve it logicaly. Each Sudoku can be solved by assigning numbers to empty cells one by one. Before assigning a number, the program checks whether it is safe to assign in the cell. It also checks that the same number is not present in the cell's row, column and 3X3 subgrid as the cell. After checking for conflicts, the program assigns the number, and recursively checks whether this assignment leads to a solution or not. If the assignment doesn’t lead to a solution, then the program tries the next number for the current empty cell. And if none of the number (1 to 9) leads to a solution, the program returns false and prints no solution exists.
@@ -31,7 +45,7 @@ The reason for copying the Sudoku Puzzle is that the function apply_solver() mod
 `@param[in] sudoku_puzzle[9][9]` The Sudoku Puzzle to be verified.  
 `@param[out] temp_sudoku[9][9]` The Sudoku Solution when solved.  
 
-@return TRUE if it is solvable, FASLE if it is not.
+@return TRUE if it is solvable, FALSE if it is not.
 
 ### `_Bool apply_solver(int [ROWS][COLS])` ###
 This function takes a partially filled Sudoku Puzzle and attempts to assign values to all EMPTY locations in such a way to meet the requirements for a Sudoku Solution (no conflict across rows, columns, and boxes).
