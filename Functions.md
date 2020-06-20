@@ -19,7 +19,7 @@ The algorithm employs the following points <br/>
 1) Sudoku game have a total of 81 cells,
 2) apply_mask function generates random numbers between 1 to 81, 
 3) The randomly generated numbers are used to represent cell locations of the puzzle,
-4) The randomly generated cell location information is then used to map to the rearranged_sudoku [9][9] array locations to mask numbers. 
+4) The randomly generated cell location information is then used to map to the rearranged_sudoku array locations to mask numbers. 
 ### void apply_mask(int reassenged_sudoku[ROWS][COLS], int diff_level, int apply_mask[ROWS][COLS]) ###
 
 `@param rearranged_sudoku [9][9], Array containing the rearranged Sudoku game`. <br/>
