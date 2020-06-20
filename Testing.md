@@ -79,25 +79,25 @@ The Sudoku solver output is tested to see if it complies with the following Sudo
 Using the following functions the above rules are tested against the Solver output to see for correctness.
 The result of the test is written to log file. <br/>
 
-The following function extracts the 3x3 solver output values and test to see if it complies with the Sudoku rules 
+The following function extracts the 3x3 solver output values and test to see if it complies with the Sudoku rules. 
 ### void extract_3x3(int solver[ROWS][COLS], FILE *fp, int tester[ROWS]) ###
 `@param [in] solver[ROWS][COLS] contains the solver 2D array output values.` <br/>
 `@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.` <br/>
 `@param[out] tester[ROWS] contains the 3x3 of the solver output.` <br/>
 
-The following extracts the columns of Sudoku output values and test to see if it complies with the Sudoku rules
+The following function extracts the columns of Sudoku output values and test to see if it complies with the Sudoku rules.
 ### void extract_columns(int solver [ROWS][COLS], FILE *fp, int tester [ROWS]) ### 
 `@param[in] solver[ROWS][COLS] contains the solver output values.` <br/>
 `@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.` <br/>
 `@param[out] tester[ROWS] contains the columns of the solver output.` <br/>
 
-The following function extracts the rows of solver output and test to see if it complies with the Sudoku rules
+The following function extracts the rows of solver output and test to see if it complies with the Sudoku rules.
 ### void extract_rows(int solver [ROWS][COLS], FILE *fp, int tester[ROWS]) ###
 `@param[in] solver[ROWS][COLS] contains the solver output values.` <br/>
 `@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.` <br/>
 `@param[out] tester[ROWS] contains the row of the solver output.`<br/>
 
-Helper function, that sorts and test the column, row or 3x3 solver output values to see if they pass the Sudoku rules test
+The following is a helper function, that sort and test the column, row or 3x3 solver output values to see if they pass the Sudoku rules test.
 ### _Bool sort_array_and_test(int tester[ROWS]) ###
 `@param[in] tester[ROWS] contains either the row, columns or the 3x3 solver output values.` <br/>
 `@param[out] _Bool is used to check if there are duplicate values in either row, column or the 3x3 solver output, if there are duplicates it returns false otherwise true.` <br/>
