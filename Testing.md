@@ -31,7 +31,7 @@ For this testing, the process mostly tests the create_sudoku_file() function. Th
 | `output_sudoku()` | `int count` | 1 |  
 ||total|21| 
  
-Table 1. Distribution of output_sudoku_test 
+Table 1. Testing distribution of output_sudoku_test 
 
 When testing begins, it will go through twenty-one different tests that verifies the limits of each function parameter. The total count of passed tests will be written in the "output_sudoku_result.log" located in the ".../test/log" directory. For each test that has failed, a message will be written in the log file to indicate which test that has failed. 
 
