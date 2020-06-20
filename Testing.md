@@ -31,3 +31,4 @@ When the test begins, it will go through twenty-one different scenarios. The res
 | `create_sudoku_file()` | `int diff_lvl` | 6 |  
 | `create_sudoku_file()` | `int output_count` | 5 |  
 | `output_sudoku()` | `int count` | 1 |  
+||total|21|
