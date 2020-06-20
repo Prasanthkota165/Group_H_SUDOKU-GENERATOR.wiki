@@ -20,5 +20,13 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 ## Apply Sudoku Solver Testing ##
 
 ## Write Sudoku Puzzle/Solution Testing ##
+For this testing, the process mostly tests the create_sudoku_file() function. The reason why is that output_sudoku() sole purpose is to call create_sudoku_file() twice. If create_sudoku_file() passes the tests, then it stands to reason that output_sudoku() will also pass by virtue of inclusion.     
 
+When the test begins, it will go through twenty-one different scenarios. The result will be written in a "output_sudoku_result.log" in the ".../test/log" directory.
 
+| Function | Parameter | # of Tests |
+| `create_sudoku_file()` | `int sudoku[][]` | 6 |
+| `create_sudoku_file()` | `int sudoku_type` | 3 |
+| `create_sudoku_file()` | `int diff_lvl` | 6 |
+| `create_sudoku_file()` | `int output_count` | 5 |
+| `output_sudoku()` | `int count` | 1 |
