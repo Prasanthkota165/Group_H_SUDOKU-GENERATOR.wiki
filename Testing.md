@@ -15,7 +15,7 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 
 ## Test Sudoku Rules Testing ## 
 
-## Apply Masking Pattern Testing ##
+## Apply Mask Testing ##
 ### PRECONDITIONS ###
 The size of the input array, rearranged_sudoku [9][9] need to 9x9. <br/>
 The data type of the input array, rearranged_sudoku [9][9] need to be an integer. <br/>
@@ -69,7 +69,7 @@ Check the function behavior when called with diff_level value of 2 and where rea
 Check the function behavior when called with diff_level value of 3 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes that is 9x9, as well as proper data values numbers 1 to 9 inclusive <br/>
 • The expected outcome of the function is 57 locations will be masked and only 24 numbers should be shown on the Sudoku game. <br/>
 
-## Apply Sudoku Solver Testing ##
+## Sudoku Solver Testing ##
 The Sudoku solver output is tested to see if it complies with the following Sudoku rules <br/>
 1) There are nine 3x3 matrices in Sudoku game <br/>
 2) The 3x3 matrix within the Sudoku puzzle can only occupy numbers from 1 to 9 and no duplicate number is allowed to occupy with in the 3x3 matrices. <br/>
