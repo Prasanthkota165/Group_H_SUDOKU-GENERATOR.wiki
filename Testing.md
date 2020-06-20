@@ -24,7 +24,7 @@ Input diff_level value need to be either 0, 1, 2 or 3, and no other values are a
 The data type of the input diff_level need to be an integer.
 
 ### POSTCONDITIONS ###
-The function must return a 9x9 2D array (masked_sudoku [9][9]), which contains masked cell locations as well as the non-masked numbers that need to be at the exact location as the original 9x9 2D input rearranged_sudoku [9][9] array.
+The function must return a 9x9 2D array (masked_sudoku [9][9]), which contains masked cell locations as well as the non-masked numbers that need to be at the exact location as the original 9x9 2D input rearranged_sudoku [9][9] array. <br/>
 The output required to meet the integrity of the Sudoku game rules. <br/>
 
 • When the function receives 0 for diff_level input the function must mask 41 locations, and 40 numbers should only be shown on the Sudoku game.<br/>
