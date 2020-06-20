@@ -24,7 +24,8 @@ For this testing, the process mostly tests the create_sudoku_file() function. Th
 
 When the test begins, it will go through twenty-one different scenarios. The result will be written in a "output_sudoku_result.log" in the ".../test/log" directory.
 
-| Function | Parameter | # of Tests |  
+| Function | Parameter | # of Tests |
+|---|---|---|  
 | `create_sudoku_file()` | `int sudoku[][]` | 6 |  
 | `create_sudoku_file()` | `int sudoku_type` | 3 |  
 | `create_sudoku_file()` | `int diff_lvl` | 6 |  
