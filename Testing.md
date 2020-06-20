@@ -20,9 +20,7 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 ## Apply Sudoku Solver Testing ##
 
 ## Write Sudoku Puzzle/Solution Testing ##
-For this testing, the process mostly tests the create_sudoku_file() function. The reason why is that output_sudoku() sole purpose is to call create_sudoku_file() twice. If create_sudoku_file() passes the tests, then it stands to reason that output_sudoku() will also pass by virtue of inclusion.     
-
-When the test begins, it will go through twenty-one different scenarios. The result will be written in a "output_sudoku_result.log" in the ".../test/log" directory.
+For this testing, the process mostly tests the create_sudoku_file() function. The reason why is that output_sudoku() sole purpose is to call create_sudoku_file() twice. If create_sudoku_file() passes the tests, then it stands to reason that output_sudoku() will also pass by virtue of inclusion. Below shows the distribution of tests:      
 
 | Function | Parameter | # of Tests |
 |---|---|---|  
@@ -32,3 +30,7 @@ When the test begins, it will go through twenty-one different scenarios. The res
 | `create_sudoku_file()` | `int output_count` | 5 |  
 | `output_sudoku()` | `int count` | 1 |  
 ||total|21|
+Table 1. Distribution of output_sudoku_test 
+
+When testing begins, it will go through twenty-one different tests that verifies the limits of each function parameter. The total count of passed tests will be written in the "output_sudoku_result.log" located in the ".../test/log" directory. For each test that has failed, a message will be written in the log file to indicate which test that has failed. 
+
