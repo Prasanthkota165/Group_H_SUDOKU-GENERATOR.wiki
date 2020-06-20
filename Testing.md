@@ -37,15 +37,17 @@ When testing begins, it will go through twenty-one different tests that verifies
 
 ### `void create_sudoku_file(int sudoku[][9], char* sudoku_type, int diff_lvl, int output_count)` ### 
 1. Function  
-`/**`  
-` *  Creates a Sudoku file for the output_sudoku() function.`  
-` *  `  
-` *  @param[in] sudoku The Sudoku with the data inside.`  
-` *  @param[in] sudoku_type The Sudoku type chosen by the user.`  
-` *  @param[in] diff_lvl The difficulty level of the Sudoku.`  
-` *  @param[in] output_count The current number of times a Sudoku pair has been created. `  
-` */`  
-`void create_sudoku_file(int sudoku[][9], char* sudoku_type, int diff_lvl, int output_count)`  
+```
+/**  
+ *  Creates a Sudoku file for the output_sudoku() function. 
+ *    
+ *  @param[in] sudoku The Sudoku with the data inside.  
+ *  @param[in] sudoku_type The Sudoku type chosen by the user.  
+ *  @param[in] diff_lvl The difficulty level of the Sudoku.  
+ *  @param[in] output_count The current number of times a Sudoku pair has been created.  
+ */  
+void create_sudoku_file(int sudoku[][9], char* sudoku_type, int diff_lvl, int output_count)
+```  
 
 2. Preconditions
    1. int sudoku[][9]:
@@ -99,14 +101,16 @@ When testing begins, it will go through twenty-one different tests that verifies
  
 ### `void output_sudoku(int sudoku_solution[9][9], int sudoku_puzzle[9][9], int diff_lvl)` ### 
 1. Function  
-`/**`  
-` *  Creates the two Sudoku CSV files for the Sudoku Puzzle and Solution in an ../output folder.` 
-` * `  
-` *  @param[in] sudoku_solution The Sudoku Solution that will be created.`  
-` *  @param[in] sudoku_puzzle The Sudoku Puzzle that will be created.`  
-` *  @param[in] diff_lvl The difficulty level of the Sudoku Puzzle.`  
-` */`  
-`void output_sudoku(int sudoku_solution[9][9], int sudoku_puzzle[9][9], int diff_lvl)`  
+```
+/**  
+ *  Creates the two Sudoku CSV files for the Sudoku Puzzle and Solution in an ../output folder. 
+ *   
+ *  @param[in] sudoku_solution The Sudoku Solution that will be created.  
+ *  @param[in] sudoku_puzzle The Sudoku Puzzle that will be created.  
+ *  @param[in] diff_lvl The difficulty level of the Sudoku Puzzle.  
+ */  
+void output_sudoku(int sudoku_solution[9][9], int sudoku_puzzle[9][9], int diff_lvl)
+```  
 
 2. Preconditions
    1. int sudoku_solution[9][9]:
