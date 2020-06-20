@@ -33,5 +33,105 @@ For this testing, the process mostly tests the create_sudoku_file() function. Th
  
 Table 1. Testing distribution of output_sudoku_test 
 
-When testing begins, it will go through twenty-one different tests that verifies the limits of each function parameter. The total count of passed tests will be written in the "output_sudoku_result.log" located in the ".../test/log" directory. For each test that has failed, a message will be written in the log file to indicate which test that has failed. 
+When testing begins, it will go through twenty-one different tests that verifies the limits of each function parameter. The total count of passed tests will be written in the "output_sudoku_result.log" located in the ".../test/log" directory. For each test that has failed, a message will be written in the log file to indicate which test that has failed.
 
+### `void create_sudoku_file(int sudoku[][9], char* sudoku_type, int diff_lvl, int output_count)` ### 
+1. Function  
+`/**`  
+` *  Creates a Sudoku file for the output_sudoku() function.`  
+` *  `  
+` *  @param[in] sudoku The Sudoku with the data inside.`  
+` *  @param[in] sudoku_type The Sudoku type chosen by the user.`  
+` *  @param[in] diff_lvl The difficulty level of the Sudoku.`  
+` *  @param[in] output_count The current number of times a Sudoku pair has been created. `  
+` */`  
+`void create_sudoku_file(int sudoku[][9], char* sudoku_type, int diff_lvl, int output_count)`  
+
+2. Preconditions
+   1. int sudoku[][9]:
+      1. The 2D array must of size 9 x 9.
+      2. Each element of the array must be an int value between 0 and 9 inclusively.
+   2. char* sudoku_type:  
+      Must be a string that is no longer than seven (7) characters.
+   3. int diff_lvl:  
+      Must be an int value between 0 and 3 inclusively.
+   4. int output_count:  
+      Must be an int value that can occupy three bytes if turned into a string. In other words, the value must be less than 1000 or greater than -999;
+
+3. Postconditions
+   1. A new folder must be created called “output” in the parent directory.
+   2. A CSV file must be created in the “output” directory named “sudoku_(sudoku_type)_(diff_lvl)_(output_count).csv”
+   3. The “diff_lvl” must be written according to the int value:
+      * 0: easy
+      * 1: normal
+      * 2: hard
+      *	3: very hard
+   4. When opened using Microsoft Excel, the csv file must have 9x9 grid with a mix of whole numbers and empty spaces, and the numbers must be between 1 and 9 inclusively.
+
+4. Testing Strategy
+   1. Parameter: int sudoku[][9]
+      1. Function call with sudoku as a 9x9 int array.  Expected result: The function will write all of the elements in the file. 
+      2. Function call with sudoku as a 9x8 int array.  Expected result: The function will repeat the first elements of the next row on the last column of the current row in the file.
+      3. Function call with sudoku as a 8x9 int array.  Expected result: The function will write empty space on the last column in the file. 
+      4. Function call with sudoku with elements that are between 1 and 9. Expected result: The function will write the character equivalent to the values. 
+      5. Function call with sudoku with some elements that are -1. Expected result: The function will write the character ‘/’ where the -1 are supposed to be. 
+      6. Function call with sudoku with some elements that are 10. Expected result: The function will write the character ‘:’ where the 10 are supposed to be. 
+
+   2. Parameter: char *sudoku_type
+      1. Function call with *sudoku_type with seven (7) characters. Expected result: The sudoku_type part of the file name will be written in full. 
+      2. Function call with *sudoku_type with six (6) characters. Expected result: The sudoku_type part of the file name will be written in full.
+      3. Function call with *sudoku_type with eight (8) characters. Expected result: The sudoku_type part of the file name will have the first seven (7) characters written.
+
+   3. Parameter: int diff_lvl
+      1. Function call with diff_lvl as value 0. Expected result: The diff_lvl part of the file name will be written as “easy”.
+      2. Function call with diff_lvl as value 1. Expected result: The diff_lvl part of the file name will be written as “normal”.
+      3. Function call with diff_lvl as value 2. Expected result: The diff_lvl part of the file name will be written as “hard”.
+      4. Function call with diff_lvl as value 3. Expected result: The diff_lvl part of the file name will be written as “very hard”.
+      5. Function call with diff_lvl as value -1. Expected result: The diff_lvl part of the file name will be written as “error”.
+      6. Function call with diff_lvl as value 4. Expected result: The diff_lvl part of the file name will be written as “error”.
+
+   4. Parameter: int output_count
+      1. Function call with output_count as value 0. Expected result: The output_count part of the file name will be written as “0”.
+      2. Function call with output_count as value 999. Expected result: The output_count part of the file name will be written as “999”.
+      3. Function call with output_count as value -998. Expected result: The output_count part of the file name will be written as “-998”.
+      4. Function call with output_count as value 1000. Expected result: This will create an error in the function.
+      5. Function call with output_count as value -999. Expected result: This will create an error in the function.
+ 
+### `void output_sudoku(int sudoku_solution[9][9], int sudoku_puzzle[9][9], int diff_lvl)` ### 
+1. Function  
+`/**`  
+` *  Creates the two Sudoku CSV files for the Sudoku Puzzle and Solution in an ../output folder.` 
+` * `  
+` *  @param[in] sudoku_solution The Sudoku Solution that will be created.`  
+` *  @param[in] sudoku_puzzle The Sudoku Puzzle that will be created.`  
+` *  @param[in] diff_lvl The difficulty level of the Sudoku Puzzle.`  
+` */`  
+`void output_sudoku(int sudoku_solution[9][9], int sudoku_puzzle[9][9], int diff_lvl)`  
+
+2. Preconditions
+   1. int sudoku_solution[9][9]:
+      1. The 2D array must of size 9 x 9.
+      2. Each element of the array must be an int value between 1 and 9 inclusively.
+   2. int sudoku_puzzle[9][9]:
+      1. The 2D array must of size 9 x 9.
+      2. Each element of the array must be an int value between 0 and 9 inclusively.
+   3. int diff_lvl:  
+      Must be an int value between 0 and 3 inclusively.
+
+3. Postconditions
+   1. A new folder must be created called “output” in the parent directory.
+   2. Two CSV files must be created in the “output” directory named “sudoku_solution_(diff_lvl)_(output_count).csv” and “sudoku_puzzle_(diff_lvl)_(output_count).csv”
+   3. The “diff_lvl” must be written according to the int value:
+      * 0: easy
+      * 1: normal
+      * 2: hard
+      *	3: very hard
+   4. When opened using Microsoft Excel, the CSV files must have 9x9 grid with a mix of whole numbers in the sudoku Solution while Sudoku Puzzle will have a mix of whole numbers and empty spaces, and the numbers must be between 1 and 9 inclusively.
+
+4. Testing Strategy  
+   Calling output_sudoku() multilple times  
+      * The output_sudoku() will be called twice. Expected Result: Four files will be created named as such:
+         * "sudoku_answer_"diff_lvl"_1.csv"
+         * "sudoku_answer_"diff_lvl"_2.csv"         
+         * "sudoku_puzzle_"diff_lvl"_1.csv"
+         * "sudoku_puzzle_"diff_lvl"_2.csv"  
