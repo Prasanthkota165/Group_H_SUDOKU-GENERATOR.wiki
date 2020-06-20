@@ -16,6 +16,58 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 ## Test Sudoku Rules Testing ## 
 
 ## Apply Masking Pattern Testing ##
+### PRECONDITIONS ###
+The size of the input array, rearranged_sudoku [9][9] need to 9x9.
+The data type of the input array, rearranged_sudoku [9][9] need to be an integer.
+All cells need to contain integer values from 1 to 9 only at the rearranged_sudoku [9][9] array.
+Input diff_level value need to be either 0, 1, 2 or 3, and no other values are allowed.
+The data type of the input diff_level need to be an integer.
+
+### POSTCONDITIONS ###
+The function must return a 9x9 2D array (masked_sudoku [9][9]), which contains masked cell locations as well as the non-masked numbers that need to be at the exact location as the original 9x9 2D input rearranged_sudoku [9][9] array.
+The output required to meet the integrity of the Sudoku game rules.
+
+• When the function receives 0 for diff_level input the function must mask 41 locations, and 40 numbers should only be shown on the Sudoku game.
+• When the function receives 1 for diff_level input, the function must mask 47 locations, and 34 numbers should only be shown on the Sudoku game.
+• When the function receives 2 for diff_level input, the function must mask 53 locations, and 28 numbers should only be shown on the Sudoku game.
+• When the function receives 3 for diff_level input, the function must mask 57 locations, and 24 numbers should only be shown on the Sudoku game.
+
+### TESTING STRATEGY ###
+Unit testing was used. The following test cases were implemented:
+
+### Negative Tests: ###
+Check the function behavior when called with wrong diff_level values:
+• When diff_level is an integer and diff_level less than 0 or diff_level greater than 3 not included.
+• The expected outcome of the test is the program will compile but it should not produce an output, therefore the program should display a message and terminate gracefully.
+
+Check the function behavior when called with wrong diff_level data type (other than int):
+• When the diff_level data type is character, character array, float, or double.
+• The expected outcome of the test is the program will compile but it will not produce the intended result, therefore the program should display a message and finish.
+
+Check the function when called with wrong rearranged_sudoku [9][9] array sizes:
+• When the rearranged_sudoku [9][9] array rows and columns sizes are not 9.
+• The expected outcome of the test is that the program will compile, run, however there are cases where it will produce an erroneous output that violates the Sudoku rules, therefore the program should display a message and end gracefully.
+
+Check the function when called with wrong rearranged_sudoku [9][9] array data values:
+• When the rearranged_sudoku [9] [9] array data is not 1 to 9 inclusive.
+• The expected outcome of the test is that the program will compile, run, and produce an output however the output violates the integrity of Sudoku game rules, therefore the program should display a message and terminate.
+
+Check the function when called with wrong rearranged_sudoku [9][9] array data type:
+• When the rearranged_sudoku [9] [9] array data type is character, character array, float, or double.
+• The expected outcome of the test is the program will compile, run, and produce an erroneous output that violates the Sudoku rules, therefore the program should display a message and exit.
+
+### Positive Tests: ###
+Check the function when called with diff_level value of 0 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes of 9x9, as well as proper data values numbers 1 to 9 inclusive.
+• The expected outcome 41 locations will be masked and only 40 numbers should be shown on the Sudoku game.
+
+Check the function behavior when called with diff_level value of 1 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes that is 9x9, as well as proper data values numbers 1 to 9 inclusive
+• The expected outcome 47 locations will be masked and only 34 numbers will be shown.
+
+Check the function behavior when called with diff_level value of 2 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes that is 9x9, as well as proper data values numbers 1 to 9 inclusive
+• The expected outcome 53 locations will be masked and only 28 numbers should be shown on the Sudoku game.
+
+Check the function behavior when called with diff_level value of 3 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes that is 9x9, as well as proper data values numbers 1 to 9 inclusive
+• The expected outcome of the function is 57 locations will be masked and only 24 numbers should be shown on the Sudoku game.
 
 ## Apply Sudoku Solver Testing ##
 The Sudoku solver output is tested to see if it complies with the following Sudoku rules
