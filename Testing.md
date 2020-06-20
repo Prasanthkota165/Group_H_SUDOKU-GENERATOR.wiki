@@ -18,6 +18,36 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 ## Apply Masking Pattern Testing ##
 
 ## Apply Sudoku Solver Testing ##
+The Sudoku solver output is tested to see if it complies with the following Sudoku rules
+1) There are nine 3x3 matrices in Sudoku game
+2) The 3x3 matrix within the Sudoku puzzle can only occupy numbers from 1 to 9 and no duplicate number is allowed to occupy with in the 3x3 matrices.
+3) Each column of the puzzle can only occupy numbers from 1 to 9 and no duplicate numbers are allowed with in each column.
+4) Each row of the puzzle can only occupy numbers from 1 to 9 and no duplicate numbers are allowed with in each row.
+ 
+Using the following functions the above rules are tested against the Solver output to see for correctness.
+The result of the test is written to log file.
+This function extracts the 3x3 values from the solver output tests if the 3x3 comply with the Sudoku rules 
+### void extract_3x3(int solver[ROWS][COLS], FILE *fp, int tester[ROWS]) ###
+`@param [in] solver[ROWS][COLS] contains the solver 2D array output values.`
+`@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.`
+`@param[out] tester[ROWS] contains either the row, or columns or the 3x3 solver output values.`
+
+This function extracts columns data and tests the columns of the solver output to see if it comply with the Sudoku rules
+### void extract_columns(int solver [ROWS][COLS], FILE *fp, int tester [ROWS]) ### 
+`@param[in] solver[ROWS][COLS] contains the solver output values.`
+`@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.`
+`@param[out] tester[ROWS] contains either the row, or columns or the 3x3 solver output data.`
+
+This function extracts rows data and tests the rows of the solver output to see if it comply with the Sudoku rules
+### void extract_rows(int solver [ROWS][COLS], FILE *fp, int tester[ROWS]) ###
+`@param[in] solver[ROWS][COLS] contains the solver output values.`
+`@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.`
+`@param[out] tester[ROWS] contains either the row, or columns or the 3x3 solver output data.`
+
+Helper function, it sorts the 3x3, column, or row solver output values and test them if they pass the Sudoku rules
+### _Bool sort_array_and_test(int tester[ROWS]) ###
+`@param[in] tester[ROWS] contains either the row, columns or the 3x3 solver output values.`
+`@param[out] _Bool is used to check if there are duplicate values in either row, column or the 3x3 solver output, if there are duplicates it returns false otherwise true.`
 
 ## Write Sudoku Puzzle/Solution Testing ##
 For this testing, the process mostly tests the create_sudoku_file() function. The reason why is that output_sudoku() sole purpose is to call create_sudoku_file() twice. If create_sudoku_file() passes the tests, then it stands to reason that output_sudoku() will also pass by virtue of inclusion. Below shows the distribution of tests:      
