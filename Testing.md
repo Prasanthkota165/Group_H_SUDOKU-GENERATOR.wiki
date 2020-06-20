@@ -17,90 +17,90 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 
 ## Apply Masking Pattern Testing ##
 ### PRECONDITIONS ###
-The size of the input array, rearranged_sudoku [9][9] need to 9x9.
-The data type of the input array, rearranged_sudoku [9][9] need to be an integer.
-All cells need to contain integer values from 1 to 9 only at the rearranged_sudoku [9][9] array.
-Input diff_level value need to be either 0, 1, 2 or 3, and no other values are allowed.
+The size of the input array, rearranged_sudoku [9][9] need to 9x9. <br/>
+The data type of the input array, rearranged_sudoku [9][9] need to be an integer. <br/>
+All cells need to contain integer values from 1 to 9 only at the rearranged_sudoku [9][9] array. <br/>
+Input diff_level value need to be either 0, 1, 2 or 3, and no other values are allowed. <br/>
 The data type of the input diff_level need to be an integer.
 
 ### POSTCONDITIONS ###
 The function must return a 9x9 2D array (masked_sudoku [9][9]), which contains masked cell locations as well as the non-masked numbers that need to be at the exact location as the original 9x9 2D input rearranged_sudoku [9][9] array.
-The output required to meet the integrity of the Sudoku game rules.
+The output required to meet the integrity of the Sudoku game rules. <br/>
 
-• When the function receives 0 for diff_level input the function must mask 41 locations, and 40 numbers should only be shown on the Sudoku game.
-• When the function receives 1 for diff_level input, the function must mask 47 locations, and 34 numbers should only be shown on the Sudoku game.
-• When the function receives 2 for diff_level input, the function must mask 53 locations, and 28 numbers should only be shown on the Sudoku game.
+• When the function receives 0 for diff_level input the function must mask 41 locations, and 40 numbers should only be shown on the Sudoku game.<br/>
+• When the function receives 1 for diff_level input, the function must mask 47 locations, and 34 numbers should only be shown on the Sudoku game.<br/>
+• When the function receives 2 for diff_level input, the function must mask 53 locations, and 28 numbers should only be shown on the Sudoku game.<br/>
 • When the function receives 3 for diff_level input, the function must mask 57 locations, and 24 numbers should only be shown on the Sudoku game.
 
 ### TESTING STRATEGY ###
 Unit testing was used. The following test cases were implemented:
 
 ### Negative Tests: ###
-Check the function behavior when called with wrong diff_level values:
-• When diff_level is an integer and diff_level less than 0 or diff_level greater than 3 not included.
-• The expected outcome of the test is the program will compile but it should not produce an output, therefore the program should display a message and terminate gracefully.
+Check the function behavior when called with wrong diff_level values:<br/>
+• When diff_level is an integer and diff_level less than 0 or diff_level greater than 3 not included.<br/>
+• The expected outcome of the test is the program will compile but it should not produce an output, therefore the program should display a message and terminate gracefully.<br/>
 
-Check the function behavior when called with wrong diff_level data type (other than int):
-• When the diff_level data type is character, character array, float, or double.
-• The expected outcome of the test is the program will compile but it will not produce the intended result, therefore the program should display a message and finish.
+Check the function behavior when called with wrong diff_level data type (other than int):<br/>
+• When the diff_level data type is character, character array, float, or double.<br/>
+• The expected outcome of the test is the program will compile but it will not produce the intended result, therefore the program should display a message and finish.<br/>
 
-Check the function when called with wrong rearranged_sudoku [9][9] array sizes:
-• When the rearranged_sudoku [9][9] array rows and columns sizes are not 9.
-• The expected outcome of the test is that the program will compile, run, however there are cases where it will produce an erroneous output that violates the Sudoku rules, therefore the program should display a message and end gracefully.
+Check the function when called with wrong rearranged_sudoku [9][9] array sizes:<br/>
+• When the rearranged_sudoku [9][9] array rows and columns sizes are not 9.<br/>
+• The expected outcome of the test is that the program will compile, run, however there are cases where it will produce an erroneous output that violates the Sudoku rules, therefore the program should display a message and end gracefully.<br/>
 
-Check the function when called with wrong rearranged_sudoku [9][9] array data values:
-• When the rearranged_sudoku [9] [9] array data is not 1 to 9 inclusive.
-• The expected outcome of the test is that the program will compile, run, and produce an output however the output violates the integrity of Sudoku game rules, therefore the program should display a message and terminate.
+Check the function when called with wrong rearranged_sudoku [9][9] array data values:<br/>
+• When the rearranged_sudoku [9] [9] array data is not 1 to 9 inclusive.<br/>
+• The expected outcome of the test is that the program will compile, run, and produce an output however the output violates the integrity of Sudoku game rules, therefore the program should display a message and terminate.<br/>
 
-Check the function when called with wrong rearranged_sudoku [9][9] array data type:
-• When the rearranged_sudoku [9] [9] array data type is character, character array, float, or double.
-• The expected outcome of the test is the program will compile, run, and produce an erroneous output that violates the Sudoku rules, therefore the program should display a message and exit.
+Check the function when called with wrong rearranged_sudoku [9][9] array data type:<br/>
+• When the rearranged_sudoku [9] [9] array data type is character, character array, float, or double.<br/>
+• The expected outcome of the test is the program will compile, run, and produce an erroneous output that violates the Sudoku rules, therefore the program should display a message and exit.<br/>
 
 ### Positive Tests: ###
-Check the function when called with diff_level value of 0 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes of 9x9, as well as proper data values numbers 1 to 9 inclusive.
-• The expected outcome 41 locations will be masked and only 40 numbers should be shown on the Sudoku game.
+Check the function when called with diff_level value of 0 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes of 9x9, as well as proper data values numbers 1 to 9 inclusive.<br/>
+• The expected outcome 41 locations will be masked and only 40 numbers should be shown on the Sudoku game.<br/>
 
-Check the function behavior when called with diff_level value of 1 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes that is 9x9, as well as proper data values numbers 1 to 9 inclusive
-• The expected outcome 47 locations will be masked and only 34 numbers will be shown.
+Check the function behavior when called with diff_level value of 1 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes that is 9x9, as well as proper data values numbers 1 to 9 inclusive<br/>
+• The expected outcome 47 locations will be masked and only 34 numbers will be shown.<br/>
 
-Check the function behavior when called with diff_level value of 2 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes that is 9x9, as well as proper data values numbers 1 to 9 inclusive
-• The expected outcome 53 locations will be masked and only 28 numbers should be shown on the Sudoku game.
+Check the function behavior when called with diff_level value of 2 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes that is 9x9, as well as proper data values numbers 1 to 9 inclusive <br/>
+• The expected outcome 53 locations will be masked and only 28 numbers should be shown on the Sudoku game. <br/>
 
-Check the function behavior when called with diff_level value of 3 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes that is 9x9, as well as proper data values numbers 1 to 9 inclusive
-• The expected outcome of the function is 57 locations will be masked and only 24 numbers should be shown on the Sudoku game.
+Check the function behavior when called with diff_level value of 3 and where rearranged_sudoku [9][9] array data type is int and have the proper rows and columns sizes that is 9x9, as well as proper data values numbers 1 to 9 inclusive <br/>
+• The expected outcome of the function is 57 locations will be masked and only 24 numbers should be shown on the Sudoku game. <br/>
 
 ## Apply Sudoku Solver Testing ##
-The Sudoku solver output is tested to see if it complies with the following Sudoku rules
-1) There are nine 3x3 matrices in Sudoku game
-2) The 3x3 matrix within the Sudoku puzzle can only occupy numbers from 1 to 9 and no duplicate number is allowed to occupy with in the 3x3 matrices.
-3) Each column of the puzzle can only occupy numbers from 1 to 9 and no duplicate numbers are allowed with in each column.
-4) Each row of the puzzle can only occupy numbers from 1 to 9 and no duplicate numbers are allowed with in each row.
+The Sudoku solver output is tested to see if it complies with the following Sudoku rules <br/>
+1) There are nine 3x3 matrices in Sudoku game <br/>
+2) The 3x3 matrix within the Sudoku puzzle can only occupy numbers from 1 to 9 and no duplicate number is allowed to occupy with in the 3x3 matrices. <br/>
+3) Each column of the puzzle can only occupy numbers from 1 to 9 and no duplicate numbers are allowed with in each column. <br/>
+4) Each row of the puzzle can only occupy numbers from 1 to 9 and no duplicate numbers are allowed with in each row.<br/>
  
 Using the following functions the above rules are tested against the Solver output to see for correctness.
-The result of the test is written to log file.
+The result of the test is written to log file. <br/>
 
 The following function extracts the 3x3 solver output values and test to see if it complies with the Sudoku rules 
 ### void extract_3x3(int solver[ROWS][COLS], FILE *fp, int tester[ROWS]) ###
 `@param [in] solver[ROWS][COLS] contains the solver 2D array output values.` <br/>
 `@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.` <br/>
-`@param[out] tester[ROWS] contains the 3x3 of the solver output.`
+`@param[out] tester[ROWS] contains the 3x3 of the solver output.` <br/>
 
 The following extracts the columns of Sudoku output values and test to see if it complies with the Sudoku rules
 ### void extract_columns(int solver [ROWS][COLS], FILE *fp, int tester [ROWS]) ### 
-`@param[in] solver[ROWS][COLS] contains the solver output values.`
-`@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.`
-`@param[out] tester[ROWS] contains the columns of the solver output.`
+`@param[in] solver[ROWS][COLS] contains the solver output values.` <br/>
+`@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.` <br/>
+`@param[out] tester[ROWS] contains the columns of the solver output.` <br/>
 
 The following function extracts the rows of solver output and test to see if it complies with the Sudoku rules
 ### void extract_rows(int solver [ROWS][COLS], FILE *fp, int tester[ROWS]) ###
-`@param[in] solver[ROWS][COLS] contains the solver output values.`
-`@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.`
-`@param[out] tester[ROWS] contains the row of the solver output.`
+`@param[in] solver[ROWS][COLS] contains the solver output values.` <br/>
+`@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.` <br/>
+`@param[out] tester[ROWS] contains the row of the solver output.`<br/>
 
 Helper function, that sorts and test the column, row or 3x3 solver output values to see if they pass the Sudoku rules test
 ### _Bool sort_array_and_test(int tester[ROWS]) ###
-`@param[in] tester[ROWS] contains either the row, columns or the 3x3 solver output values.`
-`@param[out] _Bool is used to check if there are duplicate values in either row, column or the 3x3 solver output, if there are duplicates it returns false otherwise true.`
+`@param[in] tester[ROWS] contains either the row, columns or the 3x3 solver output values.` <br/>
+`@param[out] _Bool is used to check if there are duplicate values in either row, column or the 3x3 solver output, if there are duplicates it returns false otherwise true.` <br/>
 
 ## Write Sudoku Puzzle/Solution Testing ##
 For this testing, the process mostly tests the create_sudoku_file() function. The reason why is that output_sudoku() sole purpose is to call create_sudoku_file() twice. If create_sudoku_file() passes the tests, then it stands to reason that output_sudoku() will also pass by virtue of inclusion. Below shows the distribution of tests:      
