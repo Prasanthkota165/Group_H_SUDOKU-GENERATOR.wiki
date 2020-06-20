@@ -22,9 +22,9 @@ The algorithm employs the following points
 4) The randomly generated cell location information is then used to map to the rearranged_sudoku [9][9] array locations to mask numbers. 
 ### void apply_mask(int reassenged_sudoku[ROWS][COLS], int diff_level, int apply_mask[ROWS][COLS]) ###
 
-@param rearranged_sudoku [in], Array containing the rearranged Sudoku game.
-@param diff_level [in], Difficulty level, it dictates how many numbers should be shown on Sudoku game.
-@param masked_sudoku [out], Array containing the puzzle after certain amount of numbers removed.
+`@param rearranged_sudoku [9][9]`, Array containing the rearranged Sudoku game.
+`@param diff_level`, Difficulty level, it dictates how many numbers should be shown on Sudoku game.
+`@param masked_sudoku [9][9]`, Array containing the puzzle after certain amount of numbers removed.
 
 ## Apply Sudoku Solver ## 
 In order to solve the Sudoku puzzle, backtracking was chosen as it provides a sure-fire way to solve it logicaly. Each Sudoku can be solved by assigning numbers to empty cells one by one. Before assigning a number, the program checks whether it is safe to assign in the cell. It also checks that the same number is not present in the cell's row, column and 3X3 subgrid as the cell. After checking for conflicts, the program assigns the number, and recursively checks whether this assignment leads to a solution or not. If the assignment doesn’t lead to a solution, then the program tries the next number for the current empty cell. And if none of the number (1 to 9) leads to a solution, the program returns false and prints no solution exists.
