@@ -63,7 +63,7 @@ Based on the requirements, the program can follow a simple process in five stage
    * sudoku_puzzle_lvl#_X.csv [1][2]
    * sudoku_solution_ lvl#_X.csv [1][2]  
 
-[1]: “#” represents the difficulty level of the Sudoku which is dependent on the requested difficulty level by the user.   
+[1]: “lvl#” represents the difficulty level of the Sudoku which is dependent on the requested difficulty level by the user.   
 [2]: “X” represents the iteration of the Sudoku Generator which is dependent on the number of Sudoku's requested by the user.
 
 6. When the program finishes creating all of the requested Sudoku's, the program exits the loop and ends the program. 
