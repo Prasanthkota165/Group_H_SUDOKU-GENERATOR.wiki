@@ -81,8 +81,8 @@ The result of the test is written to log file.
 
 The following function extracts the 3x3 solver output values and test to see if it complies with the Sudoku rules 
 ### void extract_3x3(int solver[ROWS][COLS], FILE *fp, int tester[ROWS]) ###
-`@param [in] solver[ROWS][COLS] contains the solver 2D array output values.`
-`@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.`
+`@param [in] solver[ROWS][COLS] contains the solver 2D array output values.` <br/>
+`@param[in] FILE *fp is the file pointer to write the test results to a log file located at /test/log.` <br/>
 `@param[out] tester[ROWS] contains the 3x3 of the solver output.`
 
 The following extracts the columns of Sudoku output values and test to see if it complies with the Sudoku rules
