@@ -14,6 +14,11 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 ## Rearrange Sudoku Rows and Columns Testing ##
 
 ## Test Sudoku Rules Testing ## 
+### PRECONDITIONS ###
+
+### POSTCONDITIONS ###
+
+### TESTING STRATEGY ###
 
 ## Apply Mask Testing ##
 ### PRECONDITIONS ###
