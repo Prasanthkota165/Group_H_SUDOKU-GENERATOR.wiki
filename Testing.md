@@ -5,7 +5,7 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 ## Run Testing ##
 
 1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
-2. Type on the terminal: make testall
+2. Type on the terminal: make runalltest
 
 ## User Input Testing ##
 
