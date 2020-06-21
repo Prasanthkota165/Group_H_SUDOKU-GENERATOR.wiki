@@ -89,7 +89,7 @@ This function takes the col_matrix (updated swapped sudoku template) and randoml
 `@param[in] r` This parameter is used to take the values of the consecutive column number after the qth column.<br/>
 
 ### `void change_rows(int row_matrix[][9], int x, int y, int z)` ###
-This function takes the row_matrix (updated sudoku template after the columns combinations interchange) and randomly interchange the rows x,y,z as stated in the algorithm. x,y,z refers to three rows of row sets <br/>[1,2,3 (1st set), 4,5,6(2nd set), 7,8,9 (3rd set)]. This function calls the choose_number function to randomly select the rows in a row set and interchange them in the order it received. If two or more row numbers are identical, then it repeats the process until it get the <br/>3 different row numbers.
+This function takes the row_matrix (updated sudoku template after the columns combinations interchange) and randomly interchange the rows x,y,z as stated in the algorithm. x,y,z refers to three rows of row sets [1,2,3 (1st set), 4,5,6(2nd set), 7,8,9 (3rd set)]. This function calls the choose_number function to randomly select the rows in a row set and interchange them in the order it received. If two or more row numbers are identical, then it repeats the process until it get the 3 different row numbers.
 
 `param[in] row_matrix[][9]` Updates the sudoku template after the rearrangement of the rows combinations consecutively. <br/>
 `@param[in] x` This parameter is used to take the values of the row number.<br/>
