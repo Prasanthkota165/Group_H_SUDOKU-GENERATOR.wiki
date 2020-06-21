@@ -24,7 +24,7 @@ Once the user enters the valid sudokus, which is between 1 to 40 in this case, t
 WARNING:<br/>
 There are two things that the user has to follow to successfully generate the sudokus.<br/>
 1. The function will not allow the user to enter any characters, strings, symbols, float values, etc.<br/>
-2. The user will have only 5 attempts each to enter the correct values for difficulty level and the number of sudokus. Once the user reaches this limit, the program exits by printing:
+2. The user will have only 5 attempts each to enter the correct values for difficulty level and the number of sudokus. Once the user reaches this limit, the program exits by printing:<br/>
  `.....You have reached maximum attempts.......`<br/>
 ## Generate Sudoku Template ##
 
