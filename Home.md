@@ -17,6 +17,7 @@ The Sudoku Generator is a program that allows the user to quickly create multipl
 * [Developer Manual](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Developer-Manual)  
    * [Algorithm](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Developer-Manual#algorithm)
    * [Software Design](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Developer-Manual#software-design)
+   * [Testing and Running the Program](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Developer-Manual#testing-and-running-the-program)
 * [Functions](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#sudoku-generator-functions)  
    * [User Input](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#users-input)
    * [Generate Sudoku Template](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/Functions#generate-sudoku-template)
