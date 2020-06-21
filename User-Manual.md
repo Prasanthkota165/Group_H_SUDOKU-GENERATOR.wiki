@@ -14,11 +14,19 @@ If you do not have git installed, then you can simply download the [zip file](ht
 
 1. Open your PC/Laptop terminal (Cygwin if using Windows) and set your directory at "/Group_H_SUDOKU-GENERATOR".   
 
-2. On the terminal, type in: make sudoku
+2. On the terminal, type in either: 
+    * make sudoku
+    * make runallsudoku 
+
+3. "make sudoku" will simply compile the program while "make runallsudoku" will compile and run the program.
 
 ## Run the program ##
-1. On the terminal (Cygwin if using Windows), set your directory at "/Group_H_SUDOKU-GENERATOR/bin".   
-2. On the terminal, type in: ./SUDOKU.exe
+1. On the terminal (Cygwin if using Windows), set your directory at "/Group_H_SUDOKU-GENERATOR".   
+
+2. On the terminal, type in either: 
+    * make runsudoku
+    * make runallsudoku
+
 3. An input message will appear requesting the Sudoku Puzzle's difficulty level. Input the **number** relevant to the difficulty level shown on the terminal and press ENTER. Their are 4 difficulty levels:
 	- **0** - Easy:        40 numbers are shown on the puzzle
 	- **1** - Medium:      34 numbers are shown on the puzzle
@@ -35,8 +43,8 @@ If you do not have git installed, then you can simply download the [zip file](ht
 
 ### Example ###
 Let say you want to generate three (3) hard Sudoku puzzles:
-1. Set your terminal directory to: .../Group_H_SUDOKU-GENERATOR/bin;
-2. Type on the terminal: ./SUDOKU.exe
+1. Set your terminal directory to: .../Group_H_SUDOKU-GENERATOR;
+2. Type on the terminal: make runallsudoku
 3. Press the "ENTER" key;
 4. When requesting difficulty level, type in: **2**; 
 5. Press the "ENTER" key;
