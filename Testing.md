@@ -15,10 +15,15 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 
 ## Test Sudoku Rules Testing ## 
 ### PRECONDITIONS ###
-
+1. The parameter rearranged_sudoku must be generated from the function rearrange_cols_rows.c
+2. 
 ### POSTCONDITIONS ###
 
 ### TESTING STRATEGY ###
+`_Bool testing_rows(int sudoku_temp[9][9],int rearranged_sudoku[9][9])`
+`_Bool testing_cols(int sudoku_temp[9][9],int rearranged_sudoku[9][9])`
+`_Bool testing_3X3(int sudoku_temp[9][9],int rearranged_sudoku[9][9])`
+`_Bool testing_main_test(int sudoku_temp[9][9],int rearranged_sudoku[9][9])`
 
 ## Apply Mask Testing ##
 ### PRECONDITIONS ###
