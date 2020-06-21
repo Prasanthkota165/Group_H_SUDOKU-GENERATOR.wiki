@@ -3,7 +3,27 @@
 In this program, multiple functions were created to support the program. They are categorized in this document by the phase of the program.
 
 ## User's Input ##
+To generate sudoku, there are 2 parameters that our program needs which should be entered by the user. This function will ask these parameters from the user to input the difficulty level for the sudoku and the number of sudokus that the user wants to generate. The difficulty level for the sudoku can be easy, medium, hard, very hard. The maximum number of sudokus that our program will allow the user to generate is set to 40.
 
+Difficulty level:
+Initially, the function asks the user to input the difficulty level as follows.
+
+Enter the difficulty level as(0,1,2,3):
+Easy :     0
+Medium:    1
+Hard:      2 
+Very hard: 3
+
+The user can enter either 0,1,2 or 3 and the difficulty level is assigned as such.
+Once the user enters a valid difficulty level, the program proceeds to ask the user for the number of sudokus that the user wants to generate which is as follows:
+
+Enter the number of sudokus that you want to generate between 1 to 40:
+
+Once the user enters the valid sudokus, which is between 1 to 40 in this case, the function prints the difficulty level and the number of sudokus that the user has entered and returns these values for further processing in the function.
+
+Warning: There are two things that the user has to follow to successfully generate the sudokus.
+1. The function will not allow the user to enter any characters, strings, symbols, float values, etc.
+2. The user will have only 5 attempts each to enter the correct values for difficulty level and the number of sudokus. Once the user reaches this limit, the program exits by prompting that the "You have reached maximum attempts."
 ## Generate Sudoku Template ##
 
 ## Rearrange Sudoku Rows and Columns ##
