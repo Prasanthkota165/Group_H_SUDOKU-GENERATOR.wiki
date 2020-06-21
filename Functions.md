@@ -50,7 +50,7 @@ To generate a sudoku a pre-defined template is needed so that we can rearrange t
 ### `void generate_sudoku_template(int sudoku_temp [9][9])` ###
 This function assigns a variable sudoku_temp[9][9] with a matrix that consists of 9 rows and 9 columns. Each row and column consists of numbers from 1 to 9 without repetition and the sum of all the numbers in any row, column and 3X3 matrix will be equal to 45.
 
-'@param[out] sudoku_temp` Returns the defined matrix in the function generate_sudoku_template.c
+`@param[out] sudoku_temp` Returns the defined matrix in the function generate_sudoku_template.c
 
 ## Rearrange Sudoku Rows and Columns ##
 
