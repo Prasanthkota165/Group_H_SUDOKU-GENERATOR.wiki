@@ -6,6 +6,7 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 
 1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
 2. Type on the terminal: make runalltest
+3. Results of the tests are located in the ".../Group_H_SUDOKU-GENERATOR/test/log" directory and are written in .log files.
 
 ## User Input Testing ##
 ### Run Testing ###
