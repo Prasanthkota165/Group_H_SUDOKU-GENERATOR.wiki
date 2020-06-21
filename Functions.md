@@ -73,7 +73,7 @@ This function is the base for the random process. It has two input parameters, r
 
 `@param[in] rangelow` This parameter determines the lowest number in the range. <br/>
 `@param[in] rangehigh` This parameter determines the highest number in the range. <br/>
-`@return` This function returns a number between rangelow and rangehigh.
+`@return` This function returns a number between rangelow and rangehigh.<br/>
 
 ### `void swap(int table[][9])` ###
 The swap function is used to interchange any 4 randomly selected numbers in each row. As stated in sudoku, it is of [1,9] values in each row. This function calls the choose_number function to select 4 values in the range [1,9] randomly in each row and interchange them. If two or more numbers selected are identical, it will continue to call the choose_number function until it get the 4 different values.
@@ -81,7 +81,7 @@ The swap function is used to interchange any 4 randomly selected numbers in each
 `@param[in] table[][9]` This parameter updates the sudoku template after successful swapping of the values. <br/>
 
 ### `void change_columns(int col_matrix[][9], int p, int q, int r)` ###
-This function takes the col_matrix (updated swapped sudoku template) and randomly interchange the columns p,q,r as stated in the algorithm. p,q,r refers to three columns of column sets [1,2,3 (1st set), 4,5,6(2nd set), 7,8,9 (3rd set)]. This function calls the choose_number function to randomly select the columns in a column set and interchange them in the order it received. If two or more column numbers are identical, then it repeats the process until it get the <br/>3 different column numbers.
+This function takes the col_matrix (updated swapped sudoku template) and randomly interchange the columns p,q,r as stated in the algorithm. p,q,r refers to three columns of column sets [1,2,3 (1st set), 4,5,6(2nd set), 7,8,9 (3rd set)]. This function calls the choose_number function to randomly select the columns in a column set and interchange them in the order it received. If two or more column numbers are identical, then it repeats the process until it get the 3 different column numbers.
 
 `@param[in] col_matrix[][9]` Updates the sudoku template after the rearrangement of the columns combinations consecutively. <br/>
 `@param[in] p` This parameter is used to take the values of the column number.<br/>
@@ -102,7 +102,7 @@ The col_groups function takes the column_group(updated sudoku template after row
 `@param[in] column_group[][9]` Updates the sudoku template after the rearrangement of 3 column groups (9x3 size). <br/>
 `@param[in] b_1[9][3]` This parameter copies the first 9x3 size of sudoku template and overwrite it's values. <br/>
 `@param[in] b_2[9][3]` This parameter copies the second 9x3 size of sudoku template and overwrite it's values. <br/>
-`@param[in] b_3[9][3]` This parameter copies the third 9x3 size of sudoku template and overwrite it's values.
+`@param[in] b_3[9][3]` This parameter copies the third 9x3 size of sudoku template and overwrite it's values.<br/>
 
 ### `void row_groups(int r_group[][9], int c_1[3][9], int c_2[3][9], int c_3[3][9])` ###
 The row_groups function takes the r_group (updated sudoku template after the column group rearrangement). This function creates 3 row groups which are 3x9 size copies of the r_group (9x9 size). It calls the choose_number function to get different combinations of row group identities. It updates the r_group, in the order it received the row group identities. If two or more row group ids are same, then it repeat the process until it gets different row group ids. 
