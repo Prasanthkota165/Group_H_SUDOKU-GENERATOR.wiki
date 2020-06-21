@@ -27,9 +27,18 @@ There are two things that the user has to follow to successfully generate the su
 2. The user will have only 5 attempts each to enter the correct values for difficulty level and the number of sudokus. Once the user reaches this limit, the program exits by printing:<br/>
  `.....You have reached maximum attempts.......`<br/>
 Algorithm:<br/>
+1. The function asks the user for difficulty level.
+2. It checks whether the entered value is correct or not by checking for the predefined conditions.
+3. If not it clears the input buffer and asks to enter the input again.
+4. If the entered value is correct, it asks the user to enter the number of sudokus that the user wants to generate and checks whether the entered value is between the range(1 to 40). 
+5. If not it clears the input buffer and asks to enter the input again.
+6. If it's correct, the program prints the difficulty level and the number of sudokus that the user has entered.
 
-### static inline void clear_input_buffer(); ###
+### static inline void clear_input_buffer() ###
 This function removes surplus characters or symbols from the input buffer. Otherwise, if restricted symbols or characters have been entered during the call to fgets(), the surplus characters (after MAX_DIGITS chars) remain in the input buffer and will be wrongly accepted as input on the next iteration of the loop.
+
+### void input_sudoku(int *diff_level,int *no_sudoku) ###
+This function asks the user to enter the difficulty level and number of sudokus that the user wants to generate. It checks whether the entered input is in the specified range. If not it clears the input buffer by using the function clear_input_buffer() and prints an error message and asks the user to enter the value again. It gives 5 chances to enter the correct value. If the user doesn't enter the correct value in any of these 5 times, the program exits by printing that you have reached maximum attempts.  
 ## Generate Sudoku Template ##
 
 ## Rearrange Sudoku Rows and Columns ##
