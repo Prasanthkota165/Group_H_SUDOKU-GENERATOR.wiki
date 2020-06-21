@@ -26,6 +26,10 @@ There are two things that the user has to follow to successfully generate the su
 1. The function will not allow the user to enter any characters, strings, symbols, float values, etc.<br/>
 2. The user will have only 5 attempts each to enter the correct values for difficulty level and the number of sudokus. Once the user reaches this limit, the program exits by printing:<br/>
  `.....You have reached maximum attempts.......`<br/>
+Algorithm:<br/>
+
+### static inline void clear_input_buffer(); ###
+This function removes surplus characters or symbols from the input buffer. Otherwise, if restricted symbols or characters have been entered during the call to fgets(), the surplus characters (after MAX_DIGITS chars) remain in the input buffer and will be wrongly accepted as input on the next iteration of the loop.
 ## Generate Sudoku Template ##
 
 ## Rearrange Sudoku Rows and Columns ##
