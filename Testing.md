@@ -15,9 +15,11 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 
 ## Test Sudoku Rules Testing ## 
 ### PRECONDITIONS ###
-1. The parameter rearranged_sudoku must be present from the function rearrange_cols_rows.c
+1. The parameter rearranged_sudoku should exist from the function rearrange_cols_rows.c
+2. The parameter sudoku_temp should exist from the function generate_sudoku_template.c
 ### POSTCONDITIONS ###
 1. The function should return a bool value.
+2. The function should test all the rows, columns, and 3X3 for the sudoku rules.
 ### TESTING STRATEGY ###
 ### `_Bool testing_rows(int sudoku_temp[9][9],int rearranged_sudoku[9][9])` ###
 The function should test all the rows for sudoku rules. Expected output: Return a bool value of true if it meets all the sudoku rules and false if there is an error.
