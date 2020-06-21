@@ -40,8 +40,10 @@ This function removes surplus characters or symbols from the input buffer. Other
 
 ### `void input_sudoku(int *diff_level,int *no_sudoku)` ###
 This function asks the user to enter the difficulty level and number of sudokus that the user wants to generate. It checks whether the entered input is in the specified range. If not it clears the input buffer by using the function clear_input_buffer() and prints an error message and asks the user to enter the value again. It gives 5 chances to enter the correct value. If the user doesn't enter the correct value in any of these 5 times, the program exits by printing that you have reached maximum attempts.<br/> 
+
 `@param[out] diff_level` The difficulty level that is entered by the user. <br/>
-`@param[out] no_sudoku` The difficulty level that is entered by the user.<br/> 
+`@param[out] no_sudoku` The difficulty level that is entered by the user.<br/>
+ 
 ## Generate Sudoku Template ##
 
 ## Rearrange Sudoku Rows and Columns ##
