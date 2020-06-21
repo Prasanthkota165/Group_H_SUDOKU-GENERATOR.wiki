@@ -8,12 +8,28 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 2. Type on the terminal: make runalltest
 
 ## User Input Testing ##
+### Run Testing ###
+1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
+2. Type on the terminal: make testinput
+3. Type on the terminal: make runtestinput
 
 ## Generate Sudoku Template Testing ##
+### Run Testing ###
+1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
+2. Type on the terminal: make testsudokutemplate
+3. Type on the terminal: make runtestsudokutemplate
 
 ## Rearrange Sudoku Rows and Columns Testing ##
+### Run Testing ###
+1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
+2. Type on the terminal: make testrearrange
+3. Type on the terminal: make runtestrearrange
 
 ## Test Sudoku Rules Testing ## 
+### Run Testing ###
+1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
+2. Type on the terminal: make testsudokutest
+3. Type on the terminal: make runtestsudokutest
 ### PRECONDITIONS ###
 1. The parameter rearranged_sudoku should exist from the function rearrange_cols_rows.c
 2. The parameter sudoku_temp should exist from the function generate_sudoku_template.c
@@ -50,6 +66,10 @@ The function should test all the rows, columns, and 3X3 matrices for sudoku rule
 `@return` True if it meets all the rules. False if there is an error.
 
 ## Apply Mask Testing ##
+### Run Testing ###
+1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
+2. Type on the terminal: make testapplymask
+3. Type on the terminal: make runtestapplymask
 ### PRECONDITIONS ###
 The size of the input array, rearranged_sudoku [9][9] need to 9x9. <br/>
 The data type of the input array, rearranged_sudoku [9][9] need to be an integer. <br/>
@@ -104,6 +124,11 @@ Check the function behavior when called with diff_level value of 3 and where rea
 • The expected outcome of the function is 57 locations will be masked and only 24 numbers should be shown on the Sudoku game. <br/>
 
 ## Sudoku Solver Testing ##
+### Run Testing ###
+1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
+2. Type on the terminal: make testsolver
+3. Type on the terminal: make runtestsolver
+### Description ###
 The Sudoku solver output is tested to see if it complies with the following Sudoku rules <br/>
 1) There are nine 3x3 matrices in Sudoku game <br/>
 2) The 3x3 matrix within the Sudoku puzzle can only occupy numbers from 1 to 9 and no duplicate number is allowed to occupy with in the 3x3 matrices. <br/>
@@ -137,6 +162,11 @@ The following is a helper function, that sort and test the column, row or 3x3 so
 `@param[out] _Bool is used to check if there are duplicate values in either row, column or the 3x3 solver output, if there are duplicates it returns false otherwise true.` <br/>
 
 ## Write Sudoku Puzzle/Solution Testing ##
+### Run Testing ###
+1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
+2. Type on the terminal: make testoutput
+3. Type on the terminal: make runtestoutput
+### Description ###
 For this testing, the process mostly tests the create_sudoku_file() function. The reason why is that output_sudoku() sole purpose is to call create_sudoku_file() twice. If create_sudoku_file() passes the tests, then it stands to reason that output_sudoku() will also pass by virtue of inclusion. Below shows the distribution of tests:      
 
 | Function | Parameter | # of Tests |
