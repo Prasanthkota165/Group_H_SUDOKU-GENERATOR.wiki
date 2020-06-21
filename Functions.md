@@ -21,8 +21,9 @@ Once the user enters a valid difficulty level, the program proceeds to ask the u
 
 Once the user enters the valid sudokus, which is between 1 to 40 in this case, the function prints the difficulty level and the number of sudokus that the user has entered and returns these values for further processing in the function.
 
-Warning: There are two things that the user has to follow to successfully generate the sudokus.
-1. The function will not allow the user to enter any characters, strings, symbols, float values, etc.
+WARNING:<br/>
+There are two things that the user has to follow to successfully generate the sudokus.<br/>
+1. The function will not allow the user to enter any characters, strings, symbols, float values, etc.<br/>
 2. The user will have only 5 attempts each to enter the correct values for difficulty level and the number of sudokus. Once the user reaches this limit, the program exits by prompting that the "You have reached maximum attempts."
 ## Generate Sudoku Template ##
 
