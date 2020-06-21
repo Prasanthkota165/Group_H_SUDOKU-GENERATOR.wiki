@@ -44,13 +44,14 @@ This function asks the user to enter the difficulty level and number of sudokus 
 `@param[out] diff_level` The difficulty level that is entered by the user. <br/>
 `@param[out] no_sudoku` The difficulty level that is entered by the user.<br/>
  
+
 ## Generate Sudoku Template ##
 To generate a sudoku a pre-defined template is needed so that we can rearrange that template to generate different patterns and also to preserve the initial template, we defined it in a separate function so that one can call to any function whenever it is needed. So this function defines a sudoku template that is used by the further functions in the program.
  
 ### `void generate_sudoku_template(int sudoku_temp [9][9])` ###
 This function assigns a variable sudoku_temp[9][9] with a matrix that consists of 9 rows and 9 columns. Each row and column consists of numbers from 1 to 9 without repetition and the sum of all the numbers in any row, column and 3X3 matrix will be equal to 45.
 
-`@param[out] sudoku_temp` Returns the defined matrix in the function generate_sudoku_template.c
+`@param[out] sudoku_temp` Returns the defined matrix in the function generate_sudoku_template.c <br/>
 
 ## Rearrange Sudoku Rows and Columns ##
 
@@ -65,39 +66,39 @@ Algorithm: <br/>
 ### `_Bool test_sudoku_rules(int rearranged_sudoku[][9])` ###
 This function checks for all the sudoku rules that are mentioned above.
 
-`@param [in] rearranged_sudoku` The output of the function rearrange_cols_rows.c
+`@param [in] rearranged_sudoku` The output of the function rearrange_cols_rows.c <br/>
 
-`@return` TRUE if the sudoku has met all the rules, FALSE if it hasn't met all the rules. 
+`@return` TRUE if the sudoku has met all the rules, FALSE if it hasn't met all the rules.  <br/>
 
 ### `_Bool test_rows(int rearranged_sudoku[][9], int a[9])` ###
 The function checks all the rules for the rows. First, it checks whether each row has all the elements from 1 to 9. Secondly, it checks whether the sum of elements of each row is equal to 45. If any violations will return a bool value of False, and True if it meets all the rules.
 
-`@param [in] rearranged_sudoku` The output of the function rearrange_cols_rows.c
-`@param [out] a` For the deletion of the element from the list.
+`@param [in] rearranged_sudoku` The output of the function rearrange_cols_rows.c <br/>
+`@param [out] a` For the deletion of the element from the list. <br/>
 
-`@return` TRUE if the sudoku has met all the rules, FALSE if it hasn't met all the rules. 
+`@return` TRUE if the sudoku has met all the rules, FALSE if it hasn't met all the rules. <br/>
 
 ### `_Bool test_cols(int rearranged_sudoku[][9], int a[9])` ###
 The function checks all the rules for the columns. First, it checks whether each column has all the elements from 1 to 9. Secondly, it checks whether the sum of elements of each column is equal to 45. If any violations will return a bool value of False, and True if it meets all the rules.
 
-`@param [in] rearranged_sudoku` The output of the function rearrange_cols_rows.c
-`@param [out] a` For the deletion of the element from the list.
+`@param [in] rearranged_sudoku` The output of the function rearrange_cols_rows.c <br/>
+`@param [out] a` For the deletion of the element from the list. <br/>
 
-`@return` TRUE if the sudoku has met all the rules, FALSE if it hasn't met all the rules. 
+`@return` TRUE if the sudoku has met all the rules, FALSE if it hasn't met all the rules. <br/>
 
 ### `_Bool test_3X3(int rearranged_sudoku[][9], int a[9])` ###
 The function checks all the rules for the 3X3 matrices. First, it checks whether each 3X3 matrix has all the elements from 1 to 9. Secondly, it checks whether the sum of elements of each 3X3 matrix is equal to 45. If any violations will return a bool value of False, and True if it meets all the rules.
 
-`@param [in] rearranged_sudoku` The output of the function rearrange_cols_rows.c
-`@param [out] a` For the deletion of the element from the list.
+`@param [in] rearranged_sudoku` The output of the function rearrange_cols_rows.c <br/>
+`@param [out] a` For the deletion of the element from the list. <br/>
 
-`@return` TRUE if the sudoku has met all the rules, FALSE if it hasn't met all the rules. 
+`@return` TRUE if the sudoku has met all the rules, FALSE if it hasn't met all the rules. <br/>
 
 ### `void delete_1(int check, int a[9])`###
 This function will delete a value from the list when given an input value that has to be deleted and returns an updated list after deletion.
 
-`@param [in] check` Element to be deleted.
-`@param [out] a` Returns the list after deleting of the element from the list.
+`@param [in] check` Element to be deleted. <br/>
+`@param [out] a` Returns the list after deleting of the element from the list. <br/>
 
 ## Apply Masking Pattern ##
 In order to create Sudoku puzzle numbers are masked (initialized to zero) based on the difficulty level. The difficulty levels are categorized as easy, medium, hard, and very hard, where 40, 34, 28, 24 numbers are only shown on the Sudoku game, conversely 41, 47, 53 and 57 numbers masked respectively.
