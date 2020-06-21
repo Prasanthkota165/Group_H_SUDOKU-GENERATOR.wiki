@@ -20,10 +20,10 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 1. The function should return a bool value.
 ### TESTING STRATEGY ###
 ### `_Bool testing_rows(int sudoku_temp[9][9],int rearranged_sudoku[9][9])` ###
-The function should test all the rows for sudoku rules and return a bool value of true if it meets all the sudoku rules and false if there is an error.
+The function should test all the rows for sudoku rules. Expected output: Return a bool value of true if it meets all the sudoku rules and false if there is an error.
 
 ### `_Bool testing_cols(int sudoku_temp[9][9],int rearranged_sudoku[9][9])` ###
-The function should test all the columns for sudoku rules and return a bool value of true if it meets all the sudoku rules and false if there is an error.
+The function should test all the columns for sudoku rules. Expected output: Return a bool value of true if it meets all the sudoku rules and false if there is an error.
 
 `@param [in] sudoku_temp` Output sudoku template from the generate_sudoku_template.c
 `@param [in] rearranged_sudoku` Output rearranged sudoku from the rearrange_cols_rows.c
@@ -32,7 +32,7 @@ The function should test all the columns for sudoku rules and return a bool valu
 
 
 ### `_Bool testing_3X3(int sudoku_temp[9][9],int rearranged_sudoku[9][9])` ###
-The function should test all the 3X3 matrices for sudoku rules and return a bool value of true if it meets all the sudoku rules and false if there is an error.
+The function should test all the 3X3 matrices for sudoku rules. Expected output: Return a bool value of true if it meets all the sudoku rules and false if there is an error.
 
 `@param [in] sudoku_temp` Output sudoku template from the generate_sudoku_template.c
 `@param [in] rearranged_sudoku` Output rearranged sudoku from the rearrange_cols_rows.c
@@ -40,7 +40,7 @@ The function should test all the 3X3 matrices for sudoku rules and return a bool
 `@return` True if it meets all the rules. False if there is an error.
 
 ### `_Bool testing_main_test(int sudoku_temp[9][9],int rearranged_sudoku[9][9])` ###
-The function should test all the rows, columns, and 3X3 matrices for sudoku rules and return a bool value of true if it meets all the sudoku rules and false if there is an error.
+The function should test all the rows, columns, and 3X3 matrices for sudoku rules. Expected output: Return a bool value of true if it meets all the sudoku rules and false if there is an error.
 
 `@param [in] sudoku_temp` Output sudoku template from the generate_sudoku_template.c
 `@param [in] rearranged_sudoku` Output rearranged sudoku from the rearrange_cols_rows.c
