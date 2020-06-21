@@ -26,6 +26,7 @@ There are two things that the user has to follow to successfully generate the su
 1. The function will not allow the user to enter any characters, strings, symbols, float values, etc.<br/>
 2. The user will have only 5 attempts each to enter the correct values for difficulty level and the number of sudokus. Once the user reaches this limit, the program exits by printing:<br/>
  `.....You have reached maximum attempts.......`<br/>
+
 Algorithm:<br/>
 1. The function asks the user for difficulty level.
 2. It checks whether the entered value is correct or not by checking for the predefined conditions.
