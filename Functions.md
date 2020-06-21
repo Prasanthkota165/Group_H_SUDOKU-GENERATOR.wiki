@@ -47,7 +47,7 @@ This function asks the user to enter the difficulty level and number of sudokus 
 ## Generate Sudoku Template ##
 To generate a sudoku a pre-defined template is needed so that we can rearrange that template to generate different patterns and also to preserve the initial template, we defined it in a separate function so that one can call to any function whenever it is needed. So this function defines a sudoku template that is used by the further functions in the program.
  
-###`void generate_sudoku_template(int sudoku_temp [9][9])'###
+### `void generate_sudoku_template(int sudoku_temp [9][9])' ###
 This function assigns a variable sudoku_temp[9][9] with a matrix that consists of 9 rows and 9 columns.
 
 '@param[out] sudoku_temp` Returns the defined matrix in the function generate_sudoku_template.c
