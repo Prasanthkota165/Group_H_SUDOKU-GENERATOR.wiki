@@ -9,15 +9,15 @@ Difficulty level:
 Initially, the function asks the user to input the difficulty level as follows.
 
 `Enter the difficulty level as(0,1,2,3):` <br/>
-`Easy :     0`
-`Medium:    1`
-`Hard:      2` 
-`Very hard: 3`
+`Easy :     0` <br/>
+`Medium:    1` <br/>
+`Hard:      2` <br/>
+`Very hard: 3` <br/>
 
 The user can enter either 0,1,2 or 3 and the difficulty level is assigned as such.
 Once the user enters a valid difficulty level, the program proceeds to ask the user for the number of sudokus that the user wants to generate which is as follows:
 
-`Enter the number of sudokus that you want to generate between 1 to 40:`
+`Enter the number of sudokus that you want to generate between 1 to 40:`<br/>
 
 Once the user enters the valid sudokus, which is between 1 to 40 in this case, the function prints the difficulty level and the number of sudokus that the user has entered and returns these values for further processing in the function.
 
