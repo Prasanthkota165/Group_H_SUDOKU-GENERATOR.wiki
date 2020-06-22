@@ -14,6 +14,35 @@ To verify if the functions of the Sudoku Generator are working properly, testing
 2. Type on the terminal: make testinput
 3. Type on the terminal: make runtestinput
 
+### Pre Conditions ###
+1. The input value for the difficulty level should be an integer and it should
+range from 0 to 3 inclusive.
+2. The input value for the number of sudokus should be an integer and it should
+range from 1 to 40 inclusive.
+
+### Post Conditions ###
+1. The program should accept all the datatypes and data formats, but the
+program proceeds only if it is an integer datatype.
+2. The program should return the integer datatype values for difficulty level
+and number of sudokus.
+
+### Testing Strategy ### 
+The testing strategy works independently from the main source file which is `input_sudoku.c`. We cannot include the main source file for automated testing because the source function will contain `scanf()` functions in the middle and we cannot automate the testing in that case. So the same logic has been implemented in test function which is suitable for automated testing. The test function will test all the scenarios that are defined below.
+
+1. It checks for any characters, strings, spaces and symbols etc., and if
+any entered should print an error message and should ask the user to input
+the value again. 
+2. The program should work for any length of string entered and should print
+an error message in that case and again ask for the input from the user.
+3. If a user enters a value that is out of range, the program should display an
+error stating that it is an invalid input and should specify guidelines on how
+to enter the correct input.
+4. After certain attempts of incorrect input values, the program should print a
+message that the maximum allowed inputs exceeded and should finish.
+
+### `_Bool input_sudoku_test(float a, float b,FILE *log)` ###
+This function checks whether the input value entered is valid or not. If it is valid, it will print the valid input that has been entered. If not it will print a message that the invalid input has been entered.
+
 ## Generate Sudoku Template Testing ##
 ### Run Testing ###
 1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
