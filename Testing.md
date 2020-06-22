@@ -53,6 +53,23 @@ This function checks whether the input value entered is valid or not. If it is v
 2. Type on the terminal: make testsudokutemplate
 3. Type on the terminal: make runtestsudokutemplate
 
+### Pre Conditions ###
+1. The function should have a parameter sudoku_temp to store the sudoku template.
+
+### Post Conditions ###
+1. The function should return a 2D 9X9 matrix of type integer.
+2. The function should print an error message if the sudoku template is not returned properly.
+
+### Testing Strategy ###
+Test 1: <br/>
+The test function will call the main source file whether it can generate the sudoku template by passing a parameter to `generate_sudoku_template()`. <br/>
+Expected output: The function should be able to print all the elements of the 2D array. <br/>
+
+Test 2: <br/>
+The testing function should print an error message if the sudoku template didn't return the 2D matrix properly.
+Expected output: The function successfully returned the 2D array.
+  
+
 ## Rearrange Sudoku Rows and Columns Testing ##
 ### Run Testing ###
 1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
