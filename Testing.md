@@ -82,16 +82,36 @@ Expected output: The function successfully returned the 2D array.
 
 ### Post Conditions ###
 1. After the rearrange_rows_cols function, the output parameter rearranged_sudoku should not have values beyond the boundaries 9x9.
-2. The output parameter rearranged_sudoku should not be identical to the input parameter sudoku_template.
+2. The output parameter rearranged_sudoku should not be identical to the input parameter sudoku_template. <br/>
 
-### Testing Strategy ###
-###_Bool swap_values(int sudoku[][9])###
-###_Bool swap_values(int sudoku[][9])###
+### Testing Strategy 
+### `_Bool swap_values(int sudoku[][9])` 
 
-Test 2: <br/>
-The testing function should print an error message if the sudoku template didn't return the 2D matrix properly.
-Expected output: The function successfully returned the 2D array.
-  
+The function swap, defined in the rearrange_rows_cols function is the base to generate different combination of number patterns in the sudoku_template. This function swap_values test the rearrange_rows_cols, whether it actually swapping the randomly selected four different numbers in each row. If they are swapped accordingly, then swap_values return TRUE or else FALSE. It takes the declared sudoku[][9] and load it with the generate_sudoku_template function which gives the input to the rearrange_rows_cols function.
+
+`@param[in] sudoku[][9]` This parameter is used as sudoku_template (input parameter to the rearrange_rows_cols). <br/> 
+### `_Bool beyond_boundary_1(int sudoku[][9])`
+This function takes the sudoku[][9] declared and load it with the generate_sudoku_template function to make it as the input parameter to the rearrange_rows_cols. It test the sudoku_template boundary conditions. sudoku_template should not have values beyond the 9x9 boundaries. Because, the rearrange_rows_cols is reading only 9x9 size sudoku_template. If the boundary conditions are within 9x9, this function returns FALSE or else TRUE.
+
+`@param[in] sudoku[][9]` This parameter is used as sudoku_template (input parameter to the rearrange_rows_cols). <br/>
+### `_Bool beyond_boundary_2(int rearranged_sudoku[][9])`
+This function takes the rearranged_sudoku[][9] declared and calls the generate_sudoku_template to get the sudoku_template. Then, it pass the sudoku_template to rearrange_rows_cols for the actual output paramter rearranged_sudoku. It test the rearranged_sudoku boundary conditions. While rearranging the sudoku_template, the function rearrange_rows_cols should not make the sudoku_template to have values beyond the 9X9 boundaries. If it satisfies the boundary conditions, then it returns FALSE or else TRUE.
+
+`@param[in] rearranged_sudoku[][9]` This parameter is used as actual rearranged_sudoku (output parameter to the rearrange_rows_cols). <br/>
+### `_Bool beyond_range_1(int sudoku[][9])`
+This function takes the sudoku[][9] declared and load it with the generate_sudoku_template function to make it as the input parameter to the rearrange_rows_cols. It test the values of sudoku_template in each row should be in the range [1,9]. sudoku_template should not contain any garbage values in any row/column. If the condition is satisfied, this function returns FALSE or else TRUE.
+
+`@param[in] sudoku[][9]` This parameter is used as sudoku_template (input parameter to the rearrange_rows_cols). <br/>
+
+### `_Bool beyond_range_2(int rearranged_sudoku[][9])`
+This function takes the rearranged_sudoku[][9] declared and calls the generate_sudoku_template to get the sudoku_template. Then, it pass the sudoku_template to rearrange_rows_cols for the actual output paramter rearranged_sudoku. It test the rearranged_sudoku boundary conditions. It test the values of rearranged_sudoku in each row should be in the range [1,9]. rearranged_sudoku should not contain any garbage values in any row/column when rearranging the sudoku_template. If the condition satisifes, this function returns FALSE or else TRUE.
+
+`@param[in] rearranged_sudoku[][9]` This parameter is used as actual rearranged_sudoku (output parameter to the rearrange_rows_cols). <br/>
+### `_Bool identical_sudokus(int sudoku[][9], int rearranged_sudoku[][9])`
+This function takes the sudoku[][9] and load it with sudoku_template. Also, it takes rearranged_sudoku and make it as the actual output parameter of the rearrange_rows_cols. It test both the parameter whether they have identical values. If they have identical values, the rearrange_rows_cols didn't do any rearrangement to the sudoku_template. It the condition satisfies, this function returns FALSE, or else TRUE.
+
+`@param[in] sudoku[][9]` This parameter is used as sudoku_template (input parameter to the rearrange_rows_cols). <br/>
+`@param[in] rearranged_sudoku[][9]` This parameter is used as actual rearranged_sudoku (output parameter to the rearrange_rows_cols). <br/>
 ## Test Sudoku Rules Testing ## 
 ### Run Testing ###
 1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
