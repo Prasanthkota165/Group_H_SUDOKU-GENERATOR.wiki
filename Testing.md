@@ -76,6 +76,22 @@ Expected output: The function successfully returned the 2D array.
 2. Type on the terminal: make testrearrange
 3. Type on the terminal: make runtestrearrange
 
+### Pre Conditions ###
+1. The input parameter sudoku_template should not exceed the defined boundary conditions 9x9.
+2. The values in each row/column/3x3 block of the 9x9 size sudoku_template should be in the range of [1,9].
+
+### Post Conditions ###
+1. After the rearrange_rows_cols function, the output parameter rearranged_sudoku should not have values beyond the boundaries 9x9.
+2. The output parameter rearranged_sudoku should not be identical to the input parameter sudoku_template.
+
+### Testing Strategy ###
+###_Bool swap_values(int sudoku[][9])###
+###_Bool swap_values(int sudoku[][9])###
+
+Test 2: <br/>
+The testing function should print an error message if the sudoku template didn't return the 2D matrix properly.
+Expected output: The function successfully returned the 2D array.
+  
 ## Test Sudoku Rules Testing ## 
 ### Run Testing ###
 1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
