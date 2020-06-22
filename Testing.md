@@ -43,6 +43,9 @@ message that the maximum allowed inputs exceeded and should finish.
 ### `_Bool input_sudoku_test(float a, float b,FILE *log)` ###
 This function checks whether the input value entered is valid or not. If it is valid, it will print the valid input that has been entered. If not it will print a message that the invalid input has been entered.
 
+'@param[in] a' The input value for difficulty level. <br/>
+`@param[in] b` The input value for number of sudokus. <br/>
+`@param[in] *log` The log file where the test results and error messages will be stored. <br/>
 ## Generate Sudoku Template Testing ##
 ### Run Testing ###
 1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
