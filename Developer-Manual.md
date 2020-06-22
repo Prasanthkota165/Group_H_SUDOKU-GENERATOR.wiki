@@ -74,7 +74,7 @@ Based on the requirements, the program can follow a simple process in five stage
 ## Testing and Running the Program  ##
 
 1. On the terminal (Cygwin if using Windows), set your directory at "/Group_H_SUDOKU-GENERATOR".
-2. On the terminal, type in: make runall
+2. On the terminal, type in: `make runall`
 3. This will compile and run and the Sudoku Generator testing and program sequentially.
 
 * View [Run the Program](https://github.com/Prasanthkota165/Group_H_SUDOKU-GENERATOR/wiki/User-Manual#run-the-program) in the User Manual to follow the instructions on how to run the program.
