@@ -21,18 +21,18 @@ range from 0 to 3 inclusive.
 range from 1 to 40 inclusive.
 
 ### Post Conditions ###
-1. The program should accept all the datatypes and data formats, but the
+1. The program should accept all the data types and data formats, but the
 program proceeds only if it is an integer datatype.
 2. The program should return the integer datatype values for difficulty level
-and number of sudokus.
+and the number of sudokus.
 
 ### Testing Strategy ### 
-The testing strategy works independently from the main source file which is `input_sudoku.c`. We cannot include the main source file for automated testing because the source function will contain `scanf()` functions in the middle and we cannot automate the testing in that case. So the same logic has been implemented in test function which is suitable for automated testing. The test function will test all the scenarios that are defined below.
+The testing strategy works independently from the main source file which is `input_sudoku.c`. We cannot include the main source file for automated testing because the source function will contain `scanf()` functions in it and we cannot automate the testing in that case. So the same logic has been used in the source function that has been implemented in test function which is compatible with automated testing. The test function will test all the scenarios that are defined below.
 
-1. It checks for any characters, strings, spaces and symbols etc., and if
+1. It checks for any characters, strings, spaces and symbols, etc., and if
 any entered should print an error message and should ask the user to input
 the value again. 
-2. The program should work for any length of string entered and should print
+2. The program should work for any length of the string entered and should print
 an error message in that case and again ask for the input from the user.
 3. If a user enters a value that is out of range, the program should display an
 error stating that it is an invalid input and should specify guidelines on how
@@ -44,8 +44,9 @@ message that the maximum allowed inputs exceeded and should finish.
 This function checks whether the input value entered is valid or not. If it is valid, it will print the valid input that has been entered. If not it will print a message that the invalid input has been entered.
 
 `@param[in] a` The input value for difficulty level. <br/>
-`@param[in] b` The input value for number of sudokus. <br/>
+`@param[in] b` The input value for the number of sudokus. <br/>
 `@param[in] *log` The log file where the test results and error messages will be stored. <br/>
+
 ## Generate Sudoku Template Testing ##
 ### Run Testing ###
 1. On the terminal (Cygwin if using Windows), set your directory at ".../Group_H_SUDOKU-GENERATOR"
