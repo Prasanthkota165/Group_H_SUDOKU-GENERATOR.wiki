@@ -85,7 +85,7 @@ Expected output: The function successfully returned the 2D array.
 2. The output parameter rearranged_sudoku should not be identical to the input parameter sudoku_template. <br/>
 
 ### Testing Strategy 
-### `_Bool swap_values(int sudoku[][9],,FILE *log)` 
+### `_Bool swap_values(int sudoku[][9],FILE *log)` 
 
 The function swap, defined in the rearrange_rows_cols function is the base to generate different combination of number patterns in the sudoku_template. This function swap_values test the rearrange_rows_cols, whether it actually swapping the randomly selected four different numbers in each row. If they are swapped accordingly, then swap_values return TRUE or else FALSE. It takes the declared sudoku[][9] and load it with the generate_sudoku_template function which gives the input to the rearrange_rows_cols function.
 
